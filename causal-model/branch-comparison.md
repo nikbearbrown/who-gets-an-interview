@@ -4,6 +4,8 @@
 
 Compared: `causal-elicitation-draft` at the folder `causal-model/` (before the later steps in this branch changed it; commit `1999146`) against `study-design-grok` at commit `c1968a7`.
 
+This report uses the letter codes this branch had at that commit (S, H, E, K, A, B, D). They have since been replaced; see [code-crosswalk.md](code-crosswalk.md).
+
 ## Summary
 
 The two drafts were written independently and reach the same design. Both build two competing models, one where what the application says decides and one where being read decides. Both keep the three classes and the two outcomes apart, refuse numbers from experts, return each expert's model for correction, and name the same central unresolved assumption.

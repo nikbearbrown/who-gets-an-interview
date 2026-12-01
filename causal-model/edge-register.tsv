@@ -1,0 +1,41 @@
+edge_id	from	to	status	conditions	test	models	was
+F01	evidence_line_placement	evidence_noticed	fictional_hypothesis	same facts and role	randomized placement vignette	main_example	(main F01)
+F02	evidence_noticed	invite	fictional_hypothesis	minimums already met	requires separate identification	main_example	(main F02)
+F03	prior_relevant_experience	invite	fictional_rival_path	credentials and content held fixed in vignette	not estimated by vignette	main_example	(main F03)
+F04	program_level_year	passes_eligibility	assumed	where the posting states a rule on program, level or year	experts describing eligible-on-paper applicants removed, or ineligible ones let through	both	K1
+F05	grades	passes_eligibility	assumed	where the posting states a grade floor	same as F04	both	K1
+F06	work_authorization	passes_eligibility	assumed	where the posting states an authorization rule	same as F04	both	K1
+F07	eligibility_rules	passes_eligibility	assumed	all postings with hard requirements	same as F04	both	K1
+F08	posting_choice	passes_eligibility	assumed	all applications	experts saying posting choice makes no difference to passing the rules	both	K2
+F09	passes_eligibility	read_by_person	assumed	failing ends the application	experts describing reviewers who read applications that failed the rules	both	K3
+F10	read_by_person	judged_fit	assumed	an application must be read to be judged	decisions made by software alone with no person judging	both	K4
+F11	prior_relevant_experience	judged_fit	assumed	applications that are read	experts saying experience does not enter judgment	both	K5
+F12	skills_held	judged_fit	assumed	applications that are read	experts saying skills do not enter judgment	both	K5
+F13	judged_fit	invite	assumed	applications that are read	invitations decided by something other than the reviewer's judgment	both	K6
+F14	interview_slots	invite	assumed	postings with a fixed number of slots	employers that add slots whenever a strong applicant appears	both	K7
+F15	invite	interview_completed	assumed	an invitation is needed but does not guarantee an interview	interviews happening without an invitation step	both	K9
+F16	application_count	interview_completed	assumed	more applications give more chances at an invitation	evidence that more applications lower the quality of each enough to cancel the gain	both	K10
+F17	scheduling_response	interview_completed	assumed	invited applicants	experts saying invited applicants essentially always interview	both	K11
+F18	scheduling_and_requisition	interview_completed	assumed	invited applicants	same as F17	both	K12
+F19	help_offered	help_used	assumed	students offered the help	offer has no effect on use	both	K13
+F20	tailoring	judged_fit	disputed	Model A: applications that are read. Model B: no such arrow	vignette for stated judgment with facts held fixed; a field design that varies tailoring alone for real stakes	A	A1; D1
+F21	clarity_and_format	judged_fit	disputed	Model A: applications that are read. Model B: no such arrow	vignette varying layout with content fixed	A	A2
+F22	help_used	tailoring	disputed	depends on what the help contains	specification of the help; measured change in applications	A	A3; D13
+F23	help_used	clarity_and_format	disputed	depends on what the help contains	same as F22	A	A3; D13
+F24	applicant_pool	invite	assumed	Model A: the pool sets how high the bar is	how reviewers describe deciding: good enough, or the best few	A	K8
+F25	application_timing	read_by_person	disputed	Model B: postings reviewed as applications arrive. Model A: no such arrow	not testable by a forced-read vignette; queue-condition vignette for stated behavior; field records of timing and review	B	B1; D2
+F26	referral_or_contact	read_by_person	disputed	Model B only	experts on whether a referral changes who gets read	B	B2
+F27	screening_process	read_by_person	assumed	Model B only	process owners describing how reading order is set and whether review is as-arrive, batch, or after deadline	B	B3
+F28	interview_slots	read_by_person	disputed	Model B: reading stops when slots fill	process owners and reviewers on whether they stop reading once slots are filled; timestamps where stored	B	B4
+F29	internal_pipeline	read_by_person	assumed	Model B only	experts on whether returning students take slots first	B	B5
+F30	applicant_pool	read_by_person	assumed	Model B: a larger pool means fewer are read	process description	B	B6; K8
+F31	help_used	posting_choice	disputed	depends on what the help contains	same as F22	B	B7; D13
+F32	help_used	application_count	disputed	depends on what the help contains	same as F22	B	B7; D13
+F33	help_used	application_timing	disputed	depends on what the help contains	same as F22	B	B7; D13
+F34	clarity_and_format	passes_eligibility	unknown	only where parsing software reads the document before a person does	technical test on fictional résumés in a test instance of the software; not expert opinion	neither	D3
+F35	help_used	judged_fit	unknown	sign unknown: text that reads as machine-written may lower judgment	vignette comparing versions	neither	D4
+F36	referral_or_contact	judged_fit	disputed	whether a referral changes the judgment or only the attention	vignette can vary a referral note; real referrals cannot be simulated	neither	D6
+F37	unmeasured_traits	help_used	unknown	not observable	random assignment removes it for the assigned comparison only	neither	D8
+F38	unmeasured_traits	interview_completed	unknown	not observable; also reaches every applicant-changeable signal	same as F37	neither	D8
+F39	non_qualification_cues	judged_fit	unknown	cannot be established by interviews; never treated as a lever	outside this study's methods; recorded so the model does not pretend the pathway is absent	neither	D9
+F40	help_used	scheduling_response	unknown	depends on what the help contains	field records separating invitations from completed interviews	neither	D10

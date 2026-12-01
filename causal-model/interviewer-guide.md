@@ -1,6 +1,6 @@
 # Interviewer guide: how hiring experts decide who gets an interview
 
-**Status:** draft v0.1.0, 2026-12-01. Not reviewed by the study leads. Not approved for use. No interview may be run from this guide until the study's human-subjects review is settled and the study leads sign off.
+**Status:** draft v0.2.0, 2026-12-01. Not reviewed by the study leads. Not approved for use. No interview may be run from this guide until the study's human-subjects review is settled and the study leads sign off.
 
 ## Summary
 
@@ -27,7 +27,7 @@ The design follows *Living Models* (Selland and Brown, draft), Chapters 14 to 18
 | The expert supplies structure the data cannot: what comes first, what the mechanism runs through, what happens if it is blocked (Ch. 14) | The five case questions ask for exactly these |
 | Ask "which comes first" instead of "which causes which" (Ch. 14, 16) | Part 3, the sequence walk |
 | Never force a direction the expert has not committed to (Ch. 14) | "Not sure" and "it depends" are recorded as answers, not as failures |
-| Experts miss common effects, feedback loops, and borrowed analogies (Ch. 15) | Part 5 has one probe for each |
+| Experts miss common effects, feedback loops, and borrowed analogies (Ch. 15) | Part 5 has one probe for each, plus a proxy check |
 | Trust intuition where feedback is fast and accurate; question it where feedback is missing (Ch. 15) | Part 2 asks what the expert finds out afterward, and the answer is coded with every claim |
 | A four-phase protocol: variables, arrows, ambiguity, confidence (Ch. 16) | Parts 3 to 7, adapted |
 | The expert sees and checks their own model before the session ends (Ch. 16) | Part 8 read-back, then the written review |
@@ -72,7 +72,7 @@ If an expert says a decision turned on something unrelated to qualifications (a 
 
 ## The session
 
-Times are guides. If time runs short, protect Parts 3, 4, and 8.
+Times are guides. If time runs short, protect the reading questions in Part 2, and Parts 3, 4, and 8.
 
 ### Part 1. Opening (5 minutes)
 
@@ -91,7 +91,18 @@ The goal is to learn what the expert can and cannot see. Every later claim is co
 - "Are there applications you never see? What happens to them, as far as you know?"
 - "After you decide, do you ever find out whether you were right? About the people you invited? About the people you didn't?"
 
-Code from this: `vantage`, and for later claims `basis` and `sees_outcome_feedback`.
+**How applications get read.** Ask every expert who reads or routes applications:
+
+- "When do you read applications: as they come in, in batches, or only after a closing date?"
+- "In what order do you go through them?"
+- "Once you have enough people for the interview slots, do you keep reading the rest, or stop?"
+- "Is it the same for every posting, or does it change?"
+
+Do not ask how many go unread or what share. Ask whether it happens and how.
+
+Code from this: `vantage`, a `review_mode` row, the `review_mode` field on every later row, and for later claims `basis` and `sees_outcome_feedback`.
+
+> Why the reading questions matter: a reviewer can describe their own procedure reliably, and it can later be checked against system timestamps where those exist. It is the one fact that splits the two models and that an interview can come close to settling. Claims are grouped by review mode in every later analysis.
 
 > Why this matters: a reviewer who only sees applications that passed a software filter can tell us a great deal about choosing among those, and nothing first-hand about the filter. This is the "among whom does this hold?" problem from *Living Models* Chapter 15.
 
@@ -126,10 +137,14 @@ Stay on the same cases. These three questions are the heart of the interview.
 
 - "For the applicant who was not invited: if you could change exactly one thing, and nothing else, what change would most plausibly have gotten them an invitation?"
 - "For the one who was invited: what one change would most plausibly have meant no invitation?"
-- Follow up every answer with all three of these:
+- Follow up every answer with these:
   - "Who controls that thing? Could the applicant have changed it within a few weeks, is it something they already have or don't, or is it on the employer's side?"
-  - "Would that change have worked by itself, or only together with something else?"
+  - "Could they have been invited without that? Was it something you had to see?" (necessary)
+  - "Would that one thing have been enough, with everything else as it was?" (enough by itself)
+  - "Or does it only work together with something else? What else?" (only with another condition)
   - "Have you actually seen a case go the other way because of that, or is this your sense of it?"
+
+  Record the answer to the middle three in the `sufficiency` field: `necessary`, `enough_alone`, `only_with_other`, or `neither`.
 
 **Question 4: what would not have mattered**
 
@@ -150,9 +165,9 @@ Restate the expert's reason as a rule in their own words, then:
 
 If the expert cannot think of an exception, record "no exception offered." Do not record "always true."
 
-### Part 5. Three checks on the story (10 minutes)
+### Part 5. Four checks on the story (10 minutes)
 
-Each check targets one known way experts get causes wrong (*Living Models* Chapter 15). Use the expert's own words for the things involved.
+The first three checks each target one known way experts get causes wrong (*Living Models* Chapter 15). The fourth comes from the draft guide on `main`. Use the expert's own words for the things involved.
 
 **Check A: among whom?** (hidden selection)
 
@@ -168,6 +183,14 @@ Each check targets one known way experts get causes wrong (*Living Models* Chapt
 **Check C: where does this belief come from?** (borrowed analogy)
 
 - "Is that something you have watched happen in this kind of hiring, or something you believe from elsewhere: another employer, another field, something you read?"
+
+**Check D: is it standing in for something else?** (proxy)
+
+- "When you noticed [X], what did it tell you about the applicant? Could [X] be standing in for something else you were really reacting to?"
+- "If you could have seen that other thing directly, would [X] still have mattered?"
+- "Had [X] already been used to decide which applications reached you?"
+
+Code a yes as a `proxy` row naming both things.
 
 ### Part 6. Invitation is not the same as an interview (5 minutes)
 

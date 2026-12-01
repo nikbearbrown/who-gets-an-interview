@@ -14,7 +14,7 @@ Three kinds of evidence can bear on the causal model. Each can carry a different
 
 The field study tests **the offer**: structured AI-assisted job-search help on top of usual co-op services. A positive result means the offer worked in that setting. It does not confirm Model A, Model B, or any single arrow, because the offer could work through wording, through timing, through sending more applications, or through steps after the invitation.
 
-Throughout, the three classes stay separate (what an applicant can change, what they already hold, what the employer controls), and being invited (Y1) stays separate from completing an interview (Y2).
+Throughout, the three classes stay separate (what an applicant can change, what they already hold, what the employer controls), and being invited (`invite`) stays separate from completing an interview (`interview_completed`).
 
 **Nothing in this plan turns expert opinion into an effect size, a probability for any person, or a screening rule.**
 
@@ -52,7 +52,7 @@ Throughout, the three classes stay separate (what an applicant can change, what 
 | How large or how frequent anything is | The interview does not ask, and impressions of frequency are driven by memorable cases. |
 | Whether their beliefs are accurate | Most reviewers never learn what became of the people they declined, so that belief has never been corrected by feedback. |
 | Whether the help changes any signal | Experts are describing hiring, not the help. |
-| Anything about discrimination pathways (D9) | Rarely reported, and not reliably. |
+| Anything about discrimination pathways (F39) | Rarely reported, and not reliably. |
 | Anything about a particular student | The unit is the expert's account of a process, not a prediction for a person. |
 
 ### Checks that make interview evidence as good as it can be
@@ -69,7 +69,7 @@ Throughout, the three classes stay separate (what an applicant can change, what 
 ### What interview results may be used for
 
 - Choosing what the vignette varies.
-- Choosing what the field study must measure to keep Y1 and Y2 apart.
+- Choosing what the field study must measure to keep `invite` and `interview_completed` apart.
 - Revising the diagrams and the register.
 
 ### What they may not be used for
@@ -86,10 +86,10 @@ A vignette here means: reviewers who know the task is hypothetical rate or choos
 
 | Arrow | How | What a result means |
 |---|---|---|
-| **D1** Tailoring → judgment | Same fictional applicant, same facts, general wording versus wording matched to the posting | Whether stated judgment moves when wording alone changes |
-| A2 Format → judgment | Same content, clear versus cluttered layout | Same, for layout |
-| **D4** Machine-sounding text → judgment | Same facts, plainly human-written versus heavily polished | Direction of any change, which could be negative |
-| D6 Referral note → judgment | Same application with and without a note that a team member suggested the applicant | Whether judgment, not just attention, moves |
+| **F20** Tailoring → judgment | Same fictional applicant, same facts, general wording versus wording matched to the posting | Whether stated judgment moves when wording alone changes |
+| F21 Format → judgment | Same content, clear versus cluttered layout | Same, for layout |
+| **F35** Machine-sounding text → judgment | Same facts, plainly human-written versus heavily polished | Direction of any change, which could be negative |
+| F36 Referral note → judgment | Same application with and without a note that a team member suggested the applicant | Whether judgment, not just attention, moves |
 | Expert "no difference" claims | Vary the thing experts said would not matter | Whether the claim survives |
 | Gates versus judgment | Cross a held credential that fails a stated rule with strong or weak wording | Whether a rule really ends the application or is weighed against other things (assumption 1) |
 | Changeable versus held | Cross tailoring with held experience | Whether wording moves judgment only when the experience is there to describe |
@@ -98,13 +98,13 @@ A vignette here means: reviewers who know the task is hypothetical rate or choos
 
 | Limit | Why it matters here |
 |---|---|
-| **D2 Timing → being read** | In a vignette every application is read. The task removes the queue, which is the whole of Model B's claim. **A vignette is therefore tilted toward Model A.** A vignette showing that tailoring moves judgment does not show Model A is right. It shows that one arrow exists among applications that are read. |
-| Slots, the pool, and the internal pipeline (E3, E4, C1) | No real scarcity |
+| **F25 Timing → being read** | In a vignette every application is read. The task removes the queue, which is the whole of Model B's claim. **A vignette is therefore tilted toward Model A.** A vignette showing that tailoring moves judgment does not show Model A is right. It shows that one arrow exists among applications that are read. |
+| Slots, the pool, and the internal pipeline (`interview_slots`, `internal_pipeline`, `applicant_pool`) | No real scarcity |
 | Real stakes | A reviewer rating fictional people has nothing to lose and may behave as they think they should |
-| Parsing software (D3) | That needs a technical test, not a human rater |
-| Completion (Y2) | No interview follows a vignette |
+| Parsing software (F34) | That needs a technical test, not a human rater |
+| Completion (`interview_completed`) | No interview follows a vignette |
 | The help itself | A vignette varies a signal, not the offer of help |
-| Loops (D7, D12) and competition between students (D11) | One-shot ratings have no time and no rivals |
+| Loops (OQ2, OQ4) and competition between students (OQ3) | One-shot ratings have no time and no rivals |
 
 ### Design notes
 
@@ -124,18 +124,18 @@ With random assignment of the offer, the comparison of the two groups answers th
 
 ### Why it is a test of the offer and not of an arrow
 
-In both diagrams the offer reaches Y2 by several routes at once:
+In both diagrams the offer reaches `interview_completed` by several routes at once:
 
 | Route | Arrows |
 |---|---|
-| Better wording, so more invitations per application | U → S4 → M3 → Y1 → Y2 |
-| Earlier applications, so more are read | U → S3 → M2 → Y1 → Y2 |
-| More applications, so more chances | U → S2 → Y2 |
-| Better choice of postings, so fewer blocked by rules | U → S1 → M1 → Y1 → Y2 |
-| Smoother scheduling after an invitation | U → S7 → Y2 |
-| A negative route: text that reads as machine-written | U → M3 (D4) |
+| Better wording, so more invitations per application | `help_used` → `tailoring` → `judged_fit` → `invite` → `interview_completed` |
+| Earlier applications, so more are read | `help_used` → `application_timing` → `read_by_person` → `invite` → `interview_completed` |
+| More applications, so more chances | `help_used` → `application_count` → `interview_completed` |
+| Better choice of postings, so fewer blocked by rules | `help_used` → `posting_choice` → `passes_eligibility` → `invite` → `interview_completed` |
+| Smoother scheduling after an invitation | `help_used` → `scheduling_response` → `interview_completed` |
+| A negative route: text that reads as machine-written | `help_used` → `judged_fit` (F35) |
 
-A rise in Y2 is consistent with any mix of these. A flat result is consistent with routes that cancel. So:
+A rise in `interview_completed` is consistent with any mix of these. A flat result is consistent with routes that cancel. So:
 
 - **A positive result does not show Model A is right**, even if the help was designed around wording.
 - **A null result does not show any arrow is absent.** The help may not have changed the signal, students may not have used it, or the eight-week window may have been too short for invitations to become interviews (application 3 in the fictional example).
@@ -144,20 +144,20 @@ A rise in Y2 is consistent with any mix of these. A flat result is consistent wi
 
 | Question | What it needs |
 |---|---|
-| Does the offer change Y2? | Random assignment of the offer; Y2 measured the same way in both groups |
-| Does the offer change Y1? | Invitations recorded separately from completed interviews, per student |
+| Does the offer change `interview_completed`? | Random assignment of the offer; `interview_completed` measured the same way in both groups |
+| Does the offer change `invite`? | Invitations recorded separately from completed interviews, per student |
 | Do invitations turn into interviews within the window? | Dates of invitation and interview, or at least their order and whether inside the window |
-| Does the offer change what students do (S1 to S5)? | Counts and timing of applications; a way to describe wording without collecting the documents into GitHub |
-| Is timing linked to being read (D2)? | Employer-side process information, which this study may never have |
-| Do students compete for the same slots (D11)? | Overlap of postings across the two groups |
-| Do students adapt after silence (D7)? | Application behavior over the eight weeks |
+| Does the offer change what students do (`posting_choice` to `clarity_and_format`)? | Counts and timing of applications; a way to describe wording without collecting the documents into GitHub |
+| Is timing linked to being read (F25)? | Employer-side process information, which this study may never have |
+| Do students compete for the same slots (OQ3)? | Overlap of postings across the two groups |
+| Do students adapt after silence (OQ2)? | Application behavior over the eight weeks |
 
 All of these involve student records. None may be collected until the approvals and consents are in place, and **none ever goes into GitHub**. The list says what the questions require. It does not say the study has, or will have, any of it.
 
 ### Traps to keep out of the analysis
 
-1. **Comparing users with non-users.** Students who take up the help differ from those who do not in ways no one measures (D8). Only the comparison by **offer** is protected by random assignment.
-2. **Comparing interview completion among invited students only.** Being invited happens after the offer and may be changed by it. The invited students in the two groups are then different kinds of students, and a comparison among them is not a fair test of anything. Report Y1 and Y2 each for everyone assigned.
+1. **Comparing users with non-users.** Students who take up the help differ from those who do not in ways no one measures (F37 and F38). Only the comparison by **offer** is protected by random assignment.
+2. **Comparing interview completion among invited students only.** Being invited happens after the offer and may be changed by it. The invited students in the two groups are then different kinds of students, and a comparison among them is not a fair test of anything. Report `invite` and `interview_completed` each for everyone assigned.
 3. **Reading the routes off the mediators.** If the offered group sends more applications and also completes more interviews, that pattern is suggestive and no more. It does not show that the extra applications caused the extra interviews.
 4. **Treating the window as neutral.** A student invited in week seven and interviewed in week ten counts as "no interview." An offer that speeds things up can look better than one that produces more invitations later.
 5. **Ignoring competition.** If students in both groups apply to the same postings with fixed slots, gains in the offered group may come partly at the other group's expense. The comparison would then overstate what would happen if everyone got the offer.
@@ -169,11 +169,11 @@ These are descriptions of what would be required. They are not proposals or comm
 
 | Arrow | Design that could bear on it |
 |---|---|
-| D1 Tailoring | Separate versions of the help, one limited to wording and one without it, assigned at random |
-| D2 Timing | A version of the help that only prompts earlier applications; or employer process records |
-| S2 Volume | A version that only supports sending more applications |
-| D11 Competition | Assignment by group rather than by student, with groups that do not share postings |
-| D12 Signal wearing out | Repeating the study across hiring cycles as use of AI help spreads |
+| F20 Tailoring | Separate versions of the help, one limited to wording and one without it, assigned at random |
+| F25 Timing | A version of the help that only prompts earlier applications; or employer process records |
+| `application_count` Volume | A version that only supports sending more applications |
+| OQ3 Competition | Assignment by group rather than by student, with groups that do not share postings |
+| OQ4 Signal wearing out | Repeating the study across hiring cycles as use of AI help spreads |
 
 ## 4. Observations that would separate the two models
 
@@ -184,11 +184,11 @@ Stated in advance, in words. None of these is available now.
 | Process owners describe eligible applications that were never opened | B (against A's assumption) | Interview, reported as belief with scope |
 | Process owners describe every eligible application being read before any decision | A (against B's central arrow) | Interview |
 | Reviewers and advisors disagree on timing, and the disagreement disappears once scope is stated | A mix: both arrows, different applications | Interview and review |
-| Wording alone moves stated judgment in a vignette | D1 exists among read applications; says nothing on D2 | Vignette |
-| Wording alone does not move stated judgment, even with nothing to lose | Against D1, and so against A | Vignette |
-| The answer differs by employer screening process | Neither model alone; the model needs E2 as a condition | Interview, then field |
-| The offer raises Y2 | Neither. Both models allow it | Field |
-| The offer raises Y1 but not Y2 | Neither, but points at the invitation-to-interview steps and the window | Field |
+| Wording alone moves stated judgment in a vignette | F20 exists among read applications; says nothing on F25 | Vignette |
+| Wording alone does not move stated judgment, even with nothing to lose | Against F20, and so against A | Vignette |
+| The answer differs by employer screening process | Neither model alone; the model needs `screening_process` as a condition | Interview, then field |
+| The offer raises `interview_completed` | Neither. Both models allow it | Field |
+| The offer raises `invite` but not `interview_completed` | Neither, but points at the invitation-to-interview steps and the window | Field |
 
 ## 5. Order of work
 
@@ -197,7 +197,7 @@ Stated in advance, in words. None of these is available now.
 3. Run interviews; code; expert review; disputed-arrow round. Register moves to 0.2.0 or later.
 4. Write down, before any vignette data exist, what will be varied and how each result will be read.
 5. Run the vignette if feasible. Update the register.
-6. Use the revised diagram to decide what the field study measures, keeping Y1 and Y2 separate.
+6. Use the revised diagram to decide what the field study measures, keeping `invite` and `interview_completed` separate.
 7. After the field study, record what it showed about the offer, and list which arrows remain untested.
 
 ## Open items for the study leads
@@ -205,4 +205,4 @@ Stated in advance, in words. None of these is available now.
 - Reconcile section 3 with the Letter of Inquiry, which this draft has not seen or changed.
 - Decide whether a vignette is in scope and who the reviewers could be.
 - Decide which public sources are approved (candidates are listed in [evidence-register.md](evidence-register.md)).
-- Decide whether competition between students for the same postings (D11) needs a design response or a stated limitation.
+- Decide whether competition between students for the same postings (OQ3) needs a design response or a stated limitation.

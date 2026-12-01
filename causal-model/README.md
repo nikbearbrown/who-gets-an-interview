@@ -1,6 +1,6 @@
 # Causal model: who gets an interview?
 
-**Status:** draft v0.1.0, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
+**Status:** draft v0.2.0, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
 
 ## Summary
 
@@ -24,7 +24,12 @@ Three deliverables:
 | [evidence-coding-template.csv](evidence-coding-template.csv) | Blank template (header only) |
 | [causal-diagrams.md](causal-diagrams.md) | Model A and Model B, the list of things, assumptions, disputed arrows, fictional worked example |
 | [evidence-register.md](evidence-register.md) | Arrow-by-arrow status, version rules, changelog, candidate public sources |
-| [evidence-register.csv](evidence-register.csv) | Evidence rows. In v0.1.0, twelve rows, all fictional |
+| [evidence-register.csv](evidence-register.csv) | Evidence rows. Twelve rows, all fictional |
+| [nodes.tsv](nodes.tsv), [edge-register.tsv](edge-register.tsv) | Source lists of things and arrows, in the column layout used on `main` |
+| [code-crosswalk.md](code-crosswalk.md) | Mapping from this folder's earlier letter codes to the scheme on `main` |
+| [tools/render.py](tools/render.py) | Regenerates the tables and diagrams from the two TSV files |
+| [branch-comparison.md](branch-comparison.md) | Report: this branch against `study-design-grok` |
+| [loi-reconciliation.md](loi-reconciliation.md) | Report: the field-study descriptions compared (the LOI was not found on `main`) |
 | [validation-plan.md](validation-plan.md) | What each kind of evidence can and cannot carry |
 
 ## How this folder relates to the rest of the repository
@@ -33,12 +38,12 @@ This draft was written before the repository's initial structure existed, so it 
 
 | File here | Overlaps with on `main` | Suggested home |
 |---|---|---|
-| `interviewer-guide.md`, `expert-review-protocol.md` | [instruments/hiring-expert-guide.md](../instruments/hiring-expert-guide.md), which is shorter and adds two probes this draft lacks: "necessary, enough by itself, or only with another condition" and "could this detail be a proxy for something else" | `instruments/` |
+| `interviewer-guide.md`, `expert-review-protocol.md` | [instruments/hiring-expert-guide.md](../instruments/hiring-expert-guide.md), which is shorter. Its two probes that this draft lacked ("necessary, enough by itself, or only with another condition" and "could this detail be a proxy for something else") have been added | `instruments/` |
 | `evidence-coding-template.*` | none | `instruments/` |
-| `causal-diagrams.md`, `evidence-register.*` | [examples/fictional-edge-register.tsv](../examples/fictional-edge-register.tsv), which uses different edge codes and a finer notion of what a reviewer notices | `methods/` and `examples/` |
+| `causal-diagrams.md`, `evidence-register.*` | [examples/fictional-edge-register.tsv](../examples/fictional-edge-register.tsv), whose edge codes this folder now continues; it has a finer notion of what a reviewer notices | `methods/` and `examples/` |
 | `validation-plan.md` | [methods/paper-2-living-models.md](../methods/paper-2-living-models.md) | `methods/` |
 
-Node and arrow codes here (S, H, E, K, A, B, D) do not match the edge codes on `main` (F01 and so on). They would need one shared scheme before merging.
+Node names and edge codes now follow the scheme on `main` (snake_case names; F01 and so on). `main`'s three example edges are carried unchanged, and this folder's edges continue from F04. The earlier letter codes are mapped in [code-crosswalk.md](code-crosswalk.md).
 
 ## The two models in one paragraph
 

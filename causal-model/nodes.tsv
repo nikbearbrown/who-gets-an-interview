@@ -1,0 +1,30 @@
+node	class	shape	label	meaning	was
+posting_choice	applicant_changeable	round	Posting choice	Which roles the student applies to	S1
+application_count	applicant_changeable	round	Number of applications	How many applications the student sends	S2
+application_timing	applicant_changeable	round	Application timing	How soon after a posting opens the student applies	S3
+tailoring	applicant_changeable	round	Tailoring	Truthful match of the résumé's wording to the posting's stated needs	S4
+clarity_and_format	applicant_changeable	round	Clarity and format	Readable by a person and by parsing software	S5
+referral_or_contact	applicant_changeable	round	Referral or direct contact	Someone flags the applicant to the employer (class disputed: some experts may sort it as already held or as the employer's)	S6
+scheduling_response	applicant_changeable	round	Scheduling response	Replying, being available, showing up	S7
+program_level_year	held_credential	box	Program, level and year	Program, degree level, and year	H1
+prior_relevant_experience	held_credential	box	Prior relevant experience	Work, co-op or project experience already done	H2
+skills_held	held_credential	box	Skills held	Skills the applicant actually has	H3
+grades	held_credential	box	Grades	Grades on record	H4
+work_authorization	held_credential	box	Work authorization	Work authorization status	H5
+eligibility_rules	employer_controlled	hex	Eligibility rules	The posting's hard requirements	E1
+screening_process	employer_controlled	hex	Screening process	Software filter, who reads, in what order, for how long; whether review is as applications arrive, in batches, or after a deadline	E2
+interview_slots	employer_controlled	hex	Interview slots	Number of interview slots for the posting	E3
+internal_pipeline	employer_controlled	hex	Internal pipeline	Returning students and internal referrals who go first	E4
+scheduling_and_requisition	employer_controlled	hex	Scheduling and requisition status	Interview timetable; whether the role stays open	E5
+applicant_pool	context	slant	Applicant pool	How many others applied to the posting, and how strong	C1
+passes_eligibility	intermediate	pill	Passes eligibility rules	The application meets the hard requirements	M1
+read_by_person	intermediate	pill	Read by a person	A person opens and reads the application	M2
+judged_fit	intermediate	pill	Reviewer judgment of fit	The reviewer's judgment of the applicant's fit	M3
+invite	outcome	double	Invited, per application	Invited to interview, for one application (node name from main)	Y1
+interview_completed	outcome	double	Completed an interview in eight weeks, per student	The student completed at least one interview within eight weeks	Y2
+help_offered	intervention	pill	Offer of help	Offer of structured AI-assisted job-search help	Z
+help_used	intervention	pill	Use of help	The student uses the help	U
+unmeasured_traits	unobserved	none	Unmeasured applicant traits	For example persistence; not observed and not drawn	L
+non_qualification_cues	unobserved	none	Cues unrelated to qualifications	Anything a reviewer may react to that is not a qualification; not drawn; never a lever	(in D9)
+evidence_line_placement	main_example	none	Evidence line placement	Node used only in main's fictional example edges F01	(main)
+evidence_noticed	main_example	none	Evidence noticed	Node used only in main's fictional example edges F01 and F02	(main)
