@@ -4,6 +4,10 @@
 
 Vacancy data describe who employers say they are looking for. They cannot show who was considered or advanced. The new dataset follows eligible applicants and observed applications through the hiring funnel. The paper asks whether the gap appears in discovery, applications, employer response, or conversion from invitation to a completed interview.
 
+## Make the existing jobs data an input
+
+Use dated Jobs postings to characterize stated requirements, Jobs Map to join eligible openings to organizations, and Shape of Work to describe the tasks and AI context of the role. Compare an applicant’s documented starting skills with a posting snapshot available at the time of application. Keep required and preferred skills separate, link back to the source, and record ambiguous or missing matches. These measures let us examine how targeting, timing, baseline skill evidence and application volume relate to outcomes. They do not establish the applicant’s actual proficiency, what a particular reviewer saw, or why a decision was made.
+
 ## Analysis and figures
 
 1. **Hiring funnel:** distinct applicants and distinct applications by application, invitation, completed interview, offer and placement. Report the person-level share with at least one completed interview within eight weeks, the application-level invitation rate among observed applications with ascertainable outcomes, and follow-up coverage. Show unknowns separately. Report both invitations and completions so screening is not confused with scheduling or withdrawal.
