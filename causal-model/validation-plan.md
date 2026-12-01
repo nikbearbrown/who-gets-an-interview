@@ -1,6 +1,6 @@
 # Validation plan
 
-**Status:** draft v0.1.0, 2026-12-01. Not reviewed by the study leads. Written without sight of the Letter of Inquiry; anything here that touches the field design must be reconciled with it by the study leads.
+**Status:** draft v0.2.0, 2026-12-01. Not reviewed by the study leads. The Letter of Inquiry was not found on `main`, so the field design here has not been reconciled with it. See [loi-reconciliation.md](loi-reconciliation.md).
 
 ## Summary
 
@@ -10,9 +10,9 @@ Three kinds of evidence can bear on the causal model. Each can carry a different
 |---|---|---|
 | **Expert interviews** | What experts believe the steps are, in what order, where the gates are, and where experts with different vantage points disagree | That any arrow is real; how large anything is; anything about applications the expert never saw |
 | **Controlled vignette** | Whether changing one thing on a fictional application, with everything else fixed, changes reviewers' stated judgment | Anything that depends on a real queue, real slots, or real stakes; anything about completing an interview |
-| **Field outcomes** | Whether offering the help changes the share of students who complete an interview within eight weeks | Which arrow carried the change, unless the design varies that arrow by itself |
+| **Field outcomes** | Whether one change to how genuine evidence is presented changes the employer's invitation decision, comparing a participant's own applications | Anything about applications outside the study slice; how often real queues close early; whether an interview was completed, unless that is recorded separately |
 
-The field study tests **the offer**: structured AI-assisted job-search help on top of usual co-op services. A positive result means the offer worked in that setting. It does not confirm Model A, Model B, or any single arrow, because the offer could work through wording, through timing, through sending more applications, or through steps after the invitation.
+The field study was first drafted as a test of **an offer** of AI-assisted help, which could not confirm any single arrow because an offer works through many routes at once. It has been redesigned (section 3) so that **one thing changes per arm**: a coin flip per posting, inside a fixed slice of each participant's own search, decides which of two frozen versions of an application is submitted. That design can bear on one arrow. It gives up the earlier outcome, the share of students completing an interview in eight weeks, unless completion is recorded separately.
 
 Throughout, the three classes stay separate (what an applicant can change, what they already hold, what the employer controls), and being invited (`invite`) stays separate from completing an interview (`interview_completed`).
 
@@ -24,7 +24,7 @@ Throughout, the three classes stay separate (what an applicant can change, what 
 
 - Experts mostly report what they have **seen**, plus what they **imagine** would have happened ("if they had applied earlier…"). The imagined cases are what the interview is designed to collect. They are informed guesses about structure, not observations of it.
 - A vignette is **doing**, in an artificial setting: the researcher changes one thing and watches the stated judgment.
-- A field experiment is **doing**, in the real setting, but only for the thing that was randomly assigned. Here that is the offer.
+- A field experiment is **doing**, in the real setting, but only for the thing that was randomly assigned. Here that is which version of an application is submitted to a posting.
 
 ## 1. What expert interviews can establish
 
@@ -114,66 +114,103 @@ A vignette here means: reviewers who know the task is hypothetical rate or choos
 - A vignette result moves an arrow to `vignette_tested`. It does not make it `field_tested`.
 - Whether reviewers can be recruited, and under what review, is not settled and is not assumed here.
 
-## 3. What requires field outcomes
+## 3. The field study
 
-### The field study's question
+This section was rewritten on 2026-12-01 to follow the study lead's review of this branch. It replaces the earlier design, which compared an offer of AI-assisted help with usual services. It also differs from the field comparison described on `main`. The three are set side by side in [loi-reconciliation.md](loi-reconciliation.md), and the differences are not settled here.
 
-> Does offering structured AI-assisted job-search help, on top of usual co-op services, increase the share of students who complete an interview within eight weeks?
+The partner is not named. Its system is called "the partner's job platform." Nothing below has been agreed with any partner, and every dependence on the partner is marked **unconfirmed**.
 
-With random assignment of the offer, the comparison of the two groups answers that question for that setting. This is the only causal conclusion the field study supports by design.
+### 3.1 The application-level layer: a study slice inside each participant's search
 
-### Why it is a test of the offer and not of an arrow
+**The question.** When one thing about how an application presents genuine evidence is changed, and everything else about the applicant and the posting stays the same, does the employer's invitation decision change?
 
-In both diagrams the offer reaches `interview_completed` by several routes at once:
+**The idea.** Each participant commits a fixed number of applications to the study and runs the rest of their search however they like. Inside that slice, a coin flip per posting decides which of two prepared versions of the application is submitted.
 
-| Route | Arrows |
-|---|---|
-| Better wording, so more invitations per application | `help_used` → `tailoring` → `judged_fit` → `invite` → `interview_completed` |
-| Earlier applications, so more are read | `help_used` → `application_timing` → `read_by_person` → `invite` → `interview_completed` |
-| More applications, so more chances | `help_used` → `application_count` → `interview_completed` |
-| Better choice of postings, so fewer blocked by rules | `help_used` → `posting_choice` → `passes_eligibility` → `invite` → `interview_completed` |
-| Smoother scheduling after an invitation | `help_used` → `scheduling_response` → `interview_completed` |
-| A negative route: text that reads as machine-written | `help_used` → `judged_fit` (F35) |
+#### How it runs
 
-A rise in `interview_completed` is consistent with any mix of these. A flat result is consistent with routes that cancel. So:
+1. **A fixed count, not a percentage.** Each participant commits the same number of applications to the slice. The ability to detect a difference comes from the number of study applications. A percentage of a short search would be too few, and it would let search length decide how much each participant contributes.
+2. **The participant lists the slice postings before anything is assigned.** Which postings are in the slice is settled first, so that assignment cannot influence the choice.
+3. **Both versions are prepared and frozen up front.** For every slice posting there are two documents: the treated version, and the participant's current materials, unchanged. Both exist and are locked before the coin is flipped.
+4. **A coin flip per posting decides which version is submitted.** The study's system flips the coin, not the participant, an advisor, or anyone who knows the postings. Treatment and control both come from inside the slice.
+5. **The rest of the participant's search is untouched** and is not part of the comparison.
 
-- **A positive result does not show Model A is right**, even if the help was designed around wording.
-- **A null result does not show any arrow is absent.** The help may not have changed the signal, students may not have used it, or the eight-week window may have been too short for invitations to become interviews (application 3 in the fictional example).
+#### Rules that keep the comparison clean
 
-### What only field data can address
+- **The slice is never compared with the rest of the participant's search.** That comparison is not randomized. Participants choose different postings for the slice than for the rest, apply to them on a different schedule, and put in different effort. Any difference between slice and non-slice applications reflects those choices as much as the treatment. The only protected comparison is treated slice applications against control slice applications.
+- **Slice postings are restricted to the partner's job platform.** The employer's own interview-selection status on that platform is then the outcome, in place of the participant's report. *Unconfirmed: that the platform records this status for every posting and that it can be released with consent.*
+- **Two postings at the same employer are never split across arms.** If a participant lists more than one posting at one employer, a single coin flip covers all of them. Otherwise one reviewer could see two different versions from the same person.
+- **Participants may exclude any posting,** including the ones they care most about. Exclusions are recorded, by kind of posting, not by name. **Estimates apply only to the kinds of postings participants chose to include.** If participants hold back their most-wanted postings, the study says nothing about those.
+- **One change per arm.** The first treatment is **surfacing genuine project evidence**: making work the participant has really done visible in the application. AI is only the means of producing the treated version. The participant reads it and signs off that every line is true. Nothing is added that the participant has not done. **Testing AI assistance itself is a separate arm,** with a different comparison, and is not this one.
+- **Co-op advisors may recommend the study. They do not assign arms and do not know which applications are treated.**
+- **A posting with no visible update is recorded as pending or unknown, never as "not invited."** The observation window for each application is fixed in advance and is the same for both arms. This follows the rule in `data/README.md` on `main`.
 
-| Question | What it needs |
-|---|---|
-| Does the offer change `interview_completed`? | Random assignment of the offer; `interview_completed` measured the same way in both groups |
-| Does the offer change `invite`? | Invitations recorded separately from completed interviews, per student |
-| Do invitations turn into interviews within the window? | Dates of invitation and interview, or at least their order and whether inside the window |
-| Does the offer change what students do (`posting_choice` to `clarity_and_format`)? | Counts and timing of applications; a way to describe wording without collecting the documents into GitHub |
-| Is timing linked to being read (F25)? | Employer-side process information, which this study may never have |
-| Do students compete for the same slots (OQ3)? | Overlap of postings across the two groups |
-| Do students adapt after silence (OQ2)? | Application behavior over the eight weeks |
+#### What this layer bears on in the causal model
 
-All of these involve student records. None may be collected until the approvals and consents are in place, and **none ever goes into GitHub**. The list says what the questions require. It does not say the study has, or will have, any of it.
+The first treatment varies how genuine evidence is presented, holding the applicant, the posting, and (within a participant) the timing plan fixed. It bears on F20 (`tailoring` → `judged_fit`) and on the example edges F01 and F02 from `main` (evidence placement → evidence noticed → invite). It is a field test of one arrow, with real stakes, which the earlier design could not offer.
 
-### Traps to keep out of the analysis
+It does not bear on F25 (`application_timing` → `read_by_person`). Timing is not what the coin flip varies. If treated and control applications are submitted at the same point in each posting's life, timing is held equal across arms, which is what the comparison needs. A treated application that is never opened cannot benefit from its treatment, so **if Model B is right for many postings, this layer will show a small difference even if presentation matters a great deal among applications that are read.** A small result is therefore not evidence against F20. The queue measurement below is what helps tell those two readings apart.
 
-1. **Comparing users with non-users.** Students who take up the help differ from those who do not in ways no one measures (F37 and F38). Only the comparison by **offer** is protected by random assignment.
-2. **Comparing interview completion among invited students only.** Being invited happens after the offer and may be changed by it. The invited students in the two groups are then different kinds of students, and a comparison among them is not a fair test of anything. Report `invite` and `interview_completed` each for everyone assigned.
-3. **Reading the routes off the mediators.** If the offered group sends more applications and also completes more interviews, that pattern is suggestive and no more. It does not show that the extra applications caused the extra interviews.
-4. **Treating the window as neutral.** A student invited in week seven and interviewed in week ten counts as "no interview." An offer that speeds things up can look better than one that produces more invitations later.
-5. **Ignoring competition.** If students in both groups apply to the same postings with fixed slots, gains in the offered group may come partly at the other group's expense. The comparison would then overstate what would happen if everyone got the offer.
-6. **Ignoring what the comparison group does anyway.** Students not offered the structured help may use AI tools on their own. The contrast is "offered structured help" versus "usual services plus whatever students do unprompted."
+#### Recording what was actually submitted
 
-### What it would take to test a single arrow in the field
+The job-search tool logs which version went into each application. Recording works alongside the coin flip, not in place of it.
 
-These are descriptions of what would be required. They are not proposals or commitments.
+- **Two results are reported.**
+  - **The effect of assignment:** invitation status for postings assigned the treated version against postings assigned the control version, whatever was actually submitted. This is the comparison the coin flip protects.
+  - **The effect of use:** the effect of assignment divided by the difference in usage rates between treated and control postings (the share of treated-assigned postings where the treated version was actually used, minus the share of control-assigned postings where it was).
+- **The assumption behind the second result:** assignment affects invitations only through which version is used. If being assigned the treated version changes anything else, such as the effort a participant puts into that posting, the second result is wrong. It also describes only the postings where assignment changed what was submitted.
+- **Contaminated control applications stay in the control group.** If a participant uses the treated version on a control posting, that posting is still analysed as control. Dropping or moving it would bring the participant's choices back into the comparison.
+- **The log alone would not be enough.** If the tool only watched, and participants chose where to use the treated version, comparing used with unused applications would be observational. Participants would use it where they expected it to matter, and a higher invitation rate there would reflect their choice of postings as much as the treatment.
+- **What the log misses.** It sees only what passes through the tool. Text pasted into a word processor or another AI tool is not seen.
+- **A stronger check, unconfirmed:** compare the document actually attached to each platform application with the two frozen versions. *Unconfirmed: that the platform can export attached documents, and that doing so is permitted.*
 
-| Arrow | Design that could bear on it |
-|---|---|
-| F20 Tailoring | Separate versions of the help, one limited to wording and one without it, assigned at random |
-| F25 Timing | A version of the help that only prompts earlier applications; or employer process records |
-| `application_count` Volume | A version that only supports sending more applications |
-| OQ3 Competition | Assignment by group rather than by student, with groups that do not share postings |
-| OQ4 Signal wearing out | Repeating the study across hiring cycles as use of AI help spreads |
+The log is also descriptive data in its own right (how much help participants use, when, on which postings), as long as it is not read as an effect.
+
+#### Queue measurement (descriptive only)
+
+For each slice application, record:
+
+- the time from the posting opening to the application being submitted;
+- where the platform or the employer's system stores it, when the employer made its interview selections.
+
+Report **the share of applications submitted after selections had already been made.**
+
+This is evidence about **how often Model B's mechanism is possible**: an application that arrives after selections cannot have been considered. It is **not evidence of the mechanism's effect.** It does not show that applying earlier would have produced an invitation, because earlier applicants differ from later ones in other ways.
+
+*Unconfirmed: whether any system stores the time at which interview selections were made.* If none does, this measurement cannot be made, and the plan should say so in its limitations.
+
+#### Planning assumptions for size
+
+> **These are planning assumptions. They are not evidence, not findings, and not estimates from any expert or partner.** They do not appear in the register, the diagrams, or the coding template.
+
+| Assumed invitation rate without treatment | Assumed gain from treatment | Applications needed |
+|---|---|---|
+| 15% | 10 percentage points | About 250 per arm, about 500 in total |
+| 15% | 5 percentage points | About 1,800 in total |
+
+About 500 applications is, for example, five slice applications from each of 100 participants.
+
+The arithmetic treats applications as independent, at the conventional settings (80% chance of detecting the assumed gain, 5% two-sided error rate). Applications from one participant are not independent, and one coin flip may cover several postings at one employer, so the real requirement will differ. **These figures must be replaced with the partner's real invitation rate and real number of applications per participant before any size is committed to.** *Unconfirmed: that the partner can supply either.*
+
+#### Limits of this layer
+
+1. **It measures invitation, not a completed interview.** The platform status is the invitation. Whether the interview took place, and when, should be recorded separately wherever it can be, and never merged with invitation. As written, this layer does not answer the question "does the share completing an interview in eight weeks rise?"
+2. **It is a comparison between a participant's own applications.** It says whether the treated version does better than the same person's unchanged materials. It does not say how participants compare with non-participants.
+3. **Competition for the same slots (OQ3).** A treated application may win a slot that another applicant, possibly another participant's control application, would have had. The result is an advantage for the treated version over the alternative. It is not the gain there would be if every applicant used it.
+4. **Only included kinds of postings.** See the exclusion rule.
+5. **Half of each participant's slice goes out with unchanged materials** although a version believed to be better exists. Whether it is better is the question being tested. Participants must understand and agree to this, and they can exclude any posting from the slice.
+6. **Employers are not told.** Both versions are truthful applications from a real applicant, so no employer is deceived about the applicant. Whether employers need to be informed that applications are part of a study is a question for the ethics office.
+7. **One posting's outcome can affect another.** An early invitation may change how a participant treats later postings. Freezing both versions and fixing the slice before assignment limits this. It does not remove it.
+
+### 3.2 Traps to keep out of the analysis
+
+1. **Comparing the slice with the rest of the search.** Not randomized. Never done.
+2. **Comparing applications where the treated version was used with those where it was not.** Use is the participant's choice. Only the comparison by assignment is protected.
+3. **Moving or dropping contaminated control applications.** They stay in the control group.
+4. **Comparing interview completion among invited applications only.** Being invited comes after assignment and may be changed by it. Report invitation and completion each for every assigned application.
+5. **Reading "no update" as "not invited."**
+6. **Reading a small difference as "presentation does not matter."** It may mean many applications were never read.
+7. **Reading the queue measurement as an effect of timing.**
+8. **Carrying the planning assumptions into any result, register entry, or diagram.**
 
 ## 4. Observations that would separate the two models
 
@@ -187,8 +224,10 @@ Stated in advance, in words. None of these is available now.
 | Wording alone moves stated judgment in a vignette | F20 exists among read applications; says nothing on F25 | Vignette |
 | Wording alone does not move stated judgment, even with nothing to lose | Against F20, and so against A | Vignette |
 | The answer differs by employer screening process | Neither model alone; the model needs `screening_process` as a condition | Interview, then field |
-| The offer raises `interview_completed` | Neither. Both models allow it | Field |
-| The offer raises `invite` but not `interview_completed` | Neither, but points at the invitation-to-interview steps and the window | Field |
+| Treated slice applications are invited more often than control ones | F20 holds with real stakes, for the kinds of postings included. Says nothing on F25 | Field, application-level layer |
+| Little or no difference between treated and control slice applications | Either F20 is weak, or many applications were never read. The queue measurement helps tell which | Field, application-level layer |
+| A large share of applications were submitted after selections had been made | Model B's mechanism is often possible. Not evidence of its effect | Field, descriptive |
+| Invitations rise but completed interviews do not | Neither, but points at the invitation-to-interview steps | Field |
 
 ## 5. Order of work
 
@@ -197,12 +236,15 @@ Stated in advance, in words. None of these is available now.
 3. Run interviews; code; expert review; disputed-arrow round. Register moves to 0.2.0 or later.
 4. Write down, before any vignette data exist, what will be varied and how each result will be read.
 5. Run the vignette if feasible. Update the register.
-6. Use the revised diagram to decide what the field study measures, keeping `invite` and `interview_completed` separate.
-7. After the field study, record what it showed about the offer, and list which arrows remain untested.
+6. Replace the planning assumptions with the partner's real invitation rate and applications per participant.
+7. Run the field study, keeping `invite` and `interview_completed` separate.
+8. Record what it showed, and list which arrows remain untested.
 
 ## Open items for the study leads
 
-- Reconcile section 3 with the Letter of Inquiry, which this draft has not seen or changed.
+- Supply the Letter of Inquiry so section 3 can be reconciled with it, and decide which field design the study follows (see [loi-reconciliation.md](loi-reconciliation.md)).
+- Decide whether a completed interview is still a required outcome. Section 3 measures invitation.
+- Confirm with the partner, when that is possible, each item marked unconfirmed in section 3.
 - Decide whether a vignette is in scope and who the reviewers could be.
 - Decide which public sources are approved (candidates are listed in [evidence-register.md](evidence-register.md)).
 - Decide whether competition between students for the same postings (OQ3) needs a design response or a stated limitation.
