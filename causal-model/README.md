@@ -28,6 +28,8 @@ Three deliverables:
 | [nodes.tsv](nodes.tsv), [edge-register.tsv](edge-register.tsv) | Source lists of things and arrows, in the column layout used on `main` |
 | [code-crosswalk.md](code-crosswalk.md) | Mapping from this folder's earlier letter codes to the scheme on `main` |
 | [tools/render.py](tools/render.py) | Regenerates the tables and diagrams from the two TSV files |
+| [claims-to-test.md](claims-to-test.md) | Causal claims from the 3-3-2 essay, registered as hypotheses with their sources and verification status |
+| [human-subjects-draft.md](human-subjects-draft.md) | DRAFT, NOT SUBMITTED: consent scripts for reviewers and students, a plain-language summary, and open questions for the ethics office |
 | [branch-comparison.md](branch-comparison.md) | Report: this branch against `study-design-grok` |
 | [loi-reconciliation.md](loi-reconciliation.md) | Report: the field-study descriptions compared (the LOI was not found on `main`) |
 | [validation-plan.md](validation-plan.md) | What each kind of evidence can and cannot carry |
@@ -81,7 +83,7 @@ What remains open:
 
 ## Open items
 
-- Human-subjects review and consent wording are not drafted and must be settled before any interview.
+- Human-subjects review must be settled before any interview. Consent wording is drafted in [human-subjects-draft.md](human-subjects-draft.md) and has not been submitted to anyone.
 - The Letter of Inquiry was not found on `main`. The field design here, the one on `main`, and the original brief differ on what is tested and on the outcome. See [loi-reconciliation.md](loi-reconciliation.md).
 - The revised field study measures invitation. Whether a completed interview within eight weeks is still a required outcome is undecided.
 - Five rules contradict the other draft branch and need a decision. See [branch-comparison.md](branch-comparison.md).

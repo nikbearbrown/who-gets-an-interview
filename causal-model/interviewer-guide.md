@@ -239,7 +239,7 @@ Explain what happens next: the written review in [expert-review-protocol.md](exp
 
 ## Things this guide still needs
 
-- Human-subjects review determination and consent wording. (Not drafted here.)
-- A decision on whether sessions may be recorded. This draft assumes notes only.
+- Human-subjects review determination. Draft consent wording is in [human-subjects-draft.md](human-subjects-draft.md). It is not submitted and not approved.
+- A decision on whether sessions may be recorded. This guide assumes notes only. The draft consent script offers audio recording as something the expert can refuse. The two must be made to agree.
 - A pilot with one or two people playing an expert from a fictional script, to time the session and find leading questions.
 - A choice of who the second coder is.
