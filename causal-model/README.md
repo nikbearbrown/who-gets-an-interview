@@ -1,6 +1,6 @@
 # Causal model: who gets an interview?
 
-**Status:** draft v0.3.0, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
+**Status:** draft v0.3.1, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
 
 ## Summary
 
@@ -29,14 +29,14 @@ Three deliverables:
 | [code-crosswalk.md](code-crosswalk.md) | Mapping from this folder's earlier letter codes to the scheme on `main` |
 | [tools/render.py](tools/render.py) | Regenerates the tables and diagrams from the two TSV files |
 | [claims-to-test.md](claims-to-test.md) | Causal claims from the 3-3-2 essay, registered as hypotheses with their sources and verification status |
-| [human-subjects-draft.md](human-subjects-draft.md) | DRAFT, NOT SUBMITTED: consent scripts for reviewers and students, a plain-language summary, and open questions for the ethics office |
+| [human-subjects-draft.md](human-subjects-draft.md) | DRAFT, NOT SUBMITTED: consent scripts for reviewers and for students in the four-group study, a plain-language summary, and open questions for the ethics office |
 | [branch-comparison.md](branch-comparison.md) | Report: this branch against `study-design-grok` |
-| [loi-reconciliation.md](loi-reconciliation.md) | Report: the field-study descriptions compared (the LOI was not found on `main`) |
+| [loi-reconciliation.md](loi-reconciliation.md) | Report: this folder against the Letter of Inquiry on `main`, and the letter against the rest of `main` |
 | [validation-plan.md](validation-plan.md) | What each kind of evidence can and cannot carry |
 
 ## How this folder relates to the rest of the repository
 
-This draft was written before the repository's initial structure existed, so it is kept in one folder and changes no other file. It belongs to Paper 2. If the study leads adopt any of it, the natural homes are:
+This draft was written before the repository's initial structure existed, so it is kept in one folder and changes no other file. Under the Letter of Inquiry, the interviews, causal models and vignette belong to the second paper, and the four-group field study to the first. If the study leads adopt any of it, the natural homes are:
 
 | File here | Overlaps with on `main` | Suggested home |
 |---|---|---|
@@ -55,7 +55,7 @@ Node names and edge codes now follow the scheme on `main` (snake_case names; F01
 
 - **Three classes of things:** signals an applicant can change within eight weeks; credentials they already hold; constraints the employer controls.
 - **Two outcomes:** being invited to interview (one application) and completing an interview within eight weeks (one student).
-- **One change per arm:** the first draft treated the field study as a test of an offer of AI-assisted help, which could not prove any single arrow. The field study has since been redesigned so that one thing changes per arm. Every participant uses the job-search tool, so the tool itself is not evaluated. This differs from the field comparison described on `main`; see [loi-reconciliation.md](loi-reconciliation.md).
+- **Offers, not arrows:** the field study follows the Letter of Inquiry on `main`. Students are assigned at random to one of four groups, three of which are offered a kind of support. Every group has the same AI assistance, so the study does not evaluate it. Each offer works through several arrows at once, so a result tests the offer and not any single arrow.
 
 ## Guardrails
 
@@ -73,19 +73,19 @@ The first draft said none of the three kinds of evidence could settle this. Afte
 
 1. **Interviews** now ask every reviewer how applications are read: as they arrive, in batches, or after a deadline, and whether reading stops once slots are filled. A reviewer can report their own procedure reliably, and claims are grouped by review mode.
 2. **The vignette** now has a queue condition, with arrival order randomized, a fixed number of slots, and a time limit, beside the original forced-read condition. It tests whether position changes invitations inside the vignette.
-3. **The field study** now flips a coin per posting, inside a fixed slice of each participant's own search, between two frozen versions of an application. One thing changes per arm, so a result bears on one arrow. A descriptive queue measurement records how many applications arrived after the employer had already chosen.
+3. **The field study** follows the Letter of Inquiry: four groups, three offers of support, and a completed interview within eight weeks as the primary outcome. Each offer works through several arrows, so the study tests offers and cannot settle this question. The letter allows for a later application-level experiment that changes one thing per application, and a descriptive queue measurement could record how many applications arrived after the employer had already chosen.
 
 What remains open:
 
 - **How often real queues close early.** The vignette cannot estimate it, because its settings are chosen by the researcher. The field measurement depends on a timestamp that may not be stored anywhere. That is unconfirmed.
-- **Whether a small field difference means presentation does not matter, or that many applications were never read.** Without the queue measurement these cannot be told apart.
-- **Whether timing itself changes invitations.** No arm varies timing alone. Support for applying early is assigned per participant, and support is not the same as timing.
+- **Whether a gain in the targeted-applications group comes from better-fitting postings or from tailoring.** The two are offered together.
+- **Whether timing itself changes interviews.** No group varies timing. Only the vignette's arrival-order condition bears on it, and only for stated behavior.
 
 ## Open items
 
 - Human-subjects review must be settled before any interview. Consent wording is drafted in [human-subjects-draft.md](human-subjects-draft.md) and has not been submitted to anyone.
-- The Letter of Inquiry was not found on `main`. The field design here, the one on `main`, and the original brief differ on what is tested and on the outcome. See [loi-reconciliation.md](loi-reconciliation.md).
-- Decided 2026-12-01: a completed interview within eight weeks remains a required outcome of the field study, with invitation reported beside it (validation plan, section 3.0). Completion is partly self-reported, and whether the partner's platform records it is unconfirmed.
+- `main`'s README and methods files still describe a two-group comparison that differs from the letter. This branch does not edit `main`. See [loi-reconciliation.md](loi-reconciliation.md).
+- Decided 2026-12-01: a completed interview within eight weeks is the primary outcome, as in the letter, with invitation reported beside it (validation plan, section 3.2). Open design points, starting with when the eight weeks begin and what counts as a completed interview, are in section 3.7.
 - Five rules contradict the other draft branch and need a decision. See [branch-comparison.md](branch-comparison.md).
 - Public source approval.
 - A pilot of the guide using fictional scripts.

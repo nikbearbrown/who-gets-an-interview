@@ -11,12 +11,12 @@ Text in `[square brackets]` is a blank that only the study leads or the ethics o
 This file holds three things:
 
 1. A consent script for **reviewers**: adult professionals who take part in an interview, a vignette session, or both.
-2. A consent script for **student participants** in the field study.
+2. A consent script for **student participants** in the four-group field study.
 3. A **plain-language study summary** for ethics review, and a list of **open questions the ethics office must decide**.
 
 The scripts are written to be read aloud or read on a page, in plain words. They follow the study design in [validation-plan.md](validation-plan.md) and the interview method in [interviewer-guide.md](interviewer-guide.md). Where those designs are unsettled, the script says so in a bracket.
 
-The field study design here is the layered one in the validation plan. It differs from the field comparison described on `main`. If the study leads choose the other design, section 2 must be rewritten. See [loi-reconciliation.md](loi-reconciliation.md).
+The field study is the four-group design in the Letter of Inquiry on `main` (`letter/who-gets-an-interview-loi.md`). This file does not name the partner; the letter does. See [loi-reconciliation.md](loi-reconciliation.md).
 
 ---
 
@@ -60,7 +60,7 @@ The field study design here is the layered one in the validation plan. It differ
 >
 > If you mention a number, such as how often something happens, we do not record it as a finding.
 >
-> `[Where de-identified notes are stored, who can see them, and for how long. Whether any de-identified notes may appear in a public repository is undecided; see open question 3.]`
+> `[Where de-identified notes are stored, who can see them, and for how long. Whether any de-identified notes may appear in a public repository is undecided; see open question 5.]`
 
 ### Checking what we understood
 
@@ -97,85 +97,72 @@ The field study design here is the layered one in the validation plan. It differ
 
 ## 2. Consent script: student participants in the field study
 
-*For adult students searching for a co-op or early-career role.*
+*For adult students about to begin a co-op search. This script covers the four-group study described in the Letter of Inquiry. The later application-level experiment would need its own consent; a note on it follows this script.*
 
 ### What this study is
 
-> We are a research team at `[organization]`. We are studying what helps applicants get invited to interview.
+> We are a research team at `[organization]`. We are studying which kinds of support help students get an interview with an employer.
 >
-> Everyone in the study uses the same job-search tool. **We are not testing whether the tool works.** We are testing what else makes a difference once everyone has it.
+> Everyone in the study keeps their usual advising and has the same AI search and drafting assistance. **We are not testing whether AI assistance works.** We are testing what else makes a difference once everyone has it.
 
 ### Taking part is your choice
 
-> Taking part is voluntary. Whether you take part has no effect on your grades, your standing in your program, the co-op services you receive, or how any advisor works with you. Co-op advisors may tell you about the study. They do not decide what you are assigned, and they are not told which of your applications are part of it.
+> Taking part is voluntary. Whether you take part has no effect on your grades, your standing in your program, the co-op services you receive, your eligibility for co-op, or how any advisor works with you.
 >
 > You must be `[18]` or older to take part.
 
-### What you will be asked to do
+### What happens if you take part
 
-> **1. Commit a set number of applications to the study.** We call this your study slice. It is `[number]` applications. The rest of your job search is yours to run however you like, and we do not interfere with it.
+> **1. A short set of questions at the start.** We ask about your earlier use of AI tools, your experience, the kinds of roles you are aiming for, and whether you have had one-to-one career coaching.
 >
-> **2. Choose which postings go in the slice.** You choose them before anything is assigned. They must be postings on `[the partner's job platform]`. **You may leave any posting out of the study, including the ones you care about most.** We record the kind of posting you leave out, not the posting itself.
+> **2. You are placed in one of four groups by a random draw.** Neither you nor we choose. The groups are:
 >
-> **3. Prepare two versions of your application for each slice posting.** One is your own current materials, **unchanged**. The other is a version with one specific change: `[for the first study: making project work you have really done easier to see]`. The tool helps produce the second version. **You read it and confirm that every line is true.** Nothing is added that you have not done. If any line is not true, you correct it or remove it before it is locked.
+> - **Relationships:** structured support for reaching out to people and holding informational conversations. You choose whom to approach and you have the conversations yourself.
+> - **Skill and evidence:** role-relevant practice, and making a piece of work you can explain and defend.
+> - **Targeted applications:** help identifying openings that fit you, and tailoring truthful applications to what they ask for.
+> - **General planning:** general co-op search planning.
 >
-> **4. A random draw decides which version is sent to each posting.** It works like a coin flip. Neither you nor we choose. **About half of your slice applications will go out with your own unchanged materials.** We do not know whether the changed version is better. That is what the study is trying to find out. If two of your slice postings are at the same employer, they get the same version.
+> **What you are offered is support, not a rule.** Whatever group you are in, you can still network, build a portfolio, tailor your applications, or do anything else you would normally do. No one will ask you to avoid any of it.
 >
-> **5. You submit the applications yourself.**
+> **3. A short role-relevant task,** `[once / at the start and again later]`, taking about `[time]`. It is scored by someone who does not know which group you are in. It is not a grade and is not shared with any employer or advisor.
+>
+> **4. Regular check-ins for eight weeks.** We ask the same questions of everyone, on the same schedule: applications you sent, conversations you had, referrals, invitations to interview, interviews that took place, and offers. `[How often, and how: the tool, a short form.]`
 
-### Random assignment of support
+### We do not know which group is best
 
-> Separately, you will be assigned at random to one of these: `[list of arms that will run]`, or to no additional support.
->
-> If you are assigned support, it is an offer. **Nothing is required.** If you are not assigned support, **you lose nothing**: you keep the tool and the usual co-op services, and you are free to network, build a portfolio, enter events, or apply whenever you like. No one will discourage you from any of it.
+> We do not know which kind of support helps most, or whether any of them helps more than general planning. That is what the study is trying to find out. Being in one group and not another may or may not make a difference to your search.
 
-### What the job-search tool records
+### Records we may ask to check
 
-> The tool keeps a log of:
+> With your **written consent**, we may check some of what you report against `[records held by the co-op program or its job platform: for example, whether an interview was scheduled]`. This is done for some participants, not all. You can take part without agreeing to this. `[Confirm.]`
 >
-> - which version of your application went to each slice posting;
-> - when you submitted each application;
-> - your activity in the tool, such as `[what is logged]`;
-> - invitations to interview that you tell it about, from any source, and whether each came through a referral;
-> - whether each interview took place, and when. We ask this for eight weeks after you enroll.
->
-> The tool sees only what passes through it. `[What the tool does not log.]`
-
-### Your application records on the platform
-
-> With your **written consent**, we will ask `[the partner]` to release these records for your slice applications: `[the employer's interview-selection status for each; the time you applied; the time selections were made, if stored; the document attached to each application, if this is permitted]`.
->
-> You can take part in the study `[without / only with]` this release. `[Decide which.]`
->
-> We do not ask for your grades, your disciplinary record, or anything about you beyond what is listed here. `[Confirm.]`
+> We do not ask for your grades, your disciplinary record, or anything beyond what is listed here. `[Confirm.]`
 
 ### How long
 
-> `[The slice: one recruitment period. If you are assigned support, we will also ask about invitations during the following recruitment period, because some results take longer to appear.]`
+> Eight weeks of check-ins from `[the start point, to be fixed]`. `[Whether there is a later follow-up, for example at the end of the co-op cycle.]`
 
 ### Risks
 
-> - **An application sent with your unchanged materials might have done better with the changed version, or the other way round.** We do not know which. You can keep any posting out of the study.
-> - **Your information.** We hold information about your job search. The steps under "How we protect your information" are meant to keep it private.
-> - **Time.** Preparing two versions takes about `[time]` per posting.
->
-> **Employers are not told which applications are part of the study.** Both versions are truthful applications from you. `[Whether employers are informed about the study is a decision for the ethics office; see open question 5.]`
+> - **Time.** The support you are offered, the task, and the check-ins take time: about `[time]` in all. Time spent on one activity is time not spent on another.
+> - **Your information.** We hold information about your job search. The steps below are meant to keep it private.
+> - **Disappointment.** You may have hoped for a different group.
 
 ### Benefits
 
-> You may or may not benefit. `[Compensation, if any.]` What we learn may help future applicants.
+> You may or may not benefit. `[Compensation, if any.]` What we learn may help future students and advisors.
 
 ### How we protect your information
 
-> Your name is replaced by a study code. `[Where the key is kept and who can see it.]` Your applications, your platform records, and the tool log are stored `[where]` and can be seen only by `[who]`. **None of your records are ever placed in a public repository.** Results are reported for groups, never for individuals. We do not produce a score or a prediction for you or for anyone.
+> Your name is replaced by a study code. `[Where the key is kept and who can see it.]` Your answers and any records are stored `[where]` and can be seen only by `[who]`. **None of your records are ever placed in a public repository.** Results are reported for groups, never for individuals. We do not produce a score or a prediction for you or for anyone. `[Whether your advisor is told which group you are in.]`
 >
 > `[Retention period and destruction.]`
 
 ### How to withdraw
 
-> You can withdraw at any time by contacting `[contact]`. You do not have to give a reason.
+> You can withdraw at any time by contacting `[contact]`. You do not have to give a reason. Withdrawing does not affect your advising or your co-op eligibility.
 >
-> If you withdraw, we stop collecting anything new, and `[we remove what we have collected / we keep what was collected before you withdrew, without your name — decide which]`. Applications already sent to employers cannot be recalled.
+> If you withdraw, we stop collecting anything new, and `[we remove what we have collected / we keep what was collected before you withdrew, without your name — decide which]`.
 
 ### Who to contact
 
@@ -186,14 +173,23 @@ The field study design here is the layered one in the validation plan. It differ
 ### Your decision
 
 > I am `[18]` or older. `[yes / no]`
-> I agree to take part in the study slice, and I understand that a random draw decides which version is sent to each posting. `[yes / no]`
-> I understand that about half of my slice applications will use my own unchanged materials. `[yes / no]`
-> I will confirm that every line of any changed version is true before it is locked. `[yes / no]`
-> I agree to random assignment of support. `[yes / no]`
-> I agree to the tool logging what is described above. `[yes / no]`
-> I consent in writing to the release of my platform application records listed above. `[yes / no; signature]`
+> I agree to take part, and I understand that a random draw decides which of four groups I am in. `[yes / no]`
+> I understand that I may do any job-search activity I like, whatever group I am in. `[yes / no]`
+> I agree to the check-ins and the task described above. `[yes / no]`
+> I consent in writing to some of my reports being checked against the records listed above. `[yes / no; signature]`
 >
 > `[How consent is documented.]`
+
+### Note: the later application-level experiment
+
+The letter allows for a later experiment in which a random draw decides which of two truthful versions of an application a student submits to a posting ([validation-plan.md](validation-plan.md), section 3.6). **It is not covered by the script above.** If it goes ahead, its consent must cover at least:
+
+- that the student commits a fixed number of applications and may leave any posting out;
+- that both versions are prepared in advance, and the student confirms every line of the changed version is true;
+- that about half of those applications go out with the student's own unchanged materials;
+- what the job-search tool logs;
+- written consent to release of the student's application records on the job platform;
+- that applications already sent cannot be recalled on withdrawal.
 
 ---
 
@@ -201,41 +197,56 @@ The field study design here is the layered one in the validation plan. It differ
 
 ### Plain-language study summary
 
-**What the study asks.** When students apply for co-op and early-career roles, what makes the difference between being invited to interview and not? In particular, once every applicant has access to the same AI job-search tool, what else matters: how genuine evidence is presented in an application, whether the applicant has built new evidence of their ability, or how the application reaches a reader?
+**What the study asks.** When students search for co-op and early-career roles, which kinds of support most improve their chance of an employer interview? Generative AI has made polished résumés and cover letters quick to produce. Once every applicant has the same AI assistance, what else matters: building professional relationships, developing and showing role-relevant skill, or targeting applications to suitable openings?
 
 **Who takes part.** Two groups of adults. First, professionals who review or advise on applications. Second, students searching for a role. `[Numbers, and where participants come from.]`
 
 **What reviewers do.** They are interviewed about how screening works, describing cases without naming anyone and without showing any records. Some also complete an exercise in which they review made-up applications from made-up applicants. They later check a written summary of what they said.
 
-**What students do.** Every student uses the same job-search tool. Each commits a fixed number of applications to the study. For each of those, two truthful versions of the application are prepared: the student's own unchanged materials, and a version with one specific change. A random draw decides which version is submitted. Students are also randomly offered, or not offered, support for one activity such as building a portfolio piece or structured networking. Nothing is required, and students not offered support keep everything they already have.
+**What students do.** Every student keeps usual advising and has the same AI search and drafting assistance. Each is assigned at random to one of four groups: structured outreach and informational conversations; role-relevant practice and a portfolio piece; help identifying fitting openings and tailoring truthful applications; or general search planning. What is offered is support. No student is asked to avoid any activity. Students complete a short role-relevant task scored without knowledge of their group, and report on their search on a common schedule for eight weeks.
 
-**What is measured.** The main outcome is whether each student completes at least one interview within eight weeks of enrolling, as recorded by the student in the tool. Invitations are measured as well and kept separate: for the committed applications, the employer's interview-selection status on the job platform, released with the student's written consent; for other channels, the student's record in the tool. `[Whether a second recruitment period is followed.]`
+**What is measured.** The main outcome is whether each student completes at least one employer interview within eight weeks, through any channel, as reported by the student on a schedule that is the same in every group. A subset of reports is checked against records where feasible and consented. Invitations, applications, conversations, referrals, portfolio evidence, offers and placements are also recorded, and invitations are kept separate from completed interviews.
 
-**What is not done.** No fictional application is sent to any real employer. No applicant states anything untrue. No student is denied any existing service. No individual is scored, ranked, or predicted. No record that identifies a person or an employer is published.
+**What is not done.** No fictional application is sent to any real employer. No applicant states anything untrue. No student is denied any existing service or told to avoid any activity. No individual is scored, ranked, or predicted. No record that identifies a person or an employer is published.
 
-**Main risks.** For students: that the version of an application chosen by the random draw does less well than the other would have; and a breach of confidentiality. For reviewers: that something said in an interview identifies a person or an employer. For employers: see open question 5.
+**Main risks.** For students: time spent on the offered activity, the task and the check-ins; a breach of confidentiality; and the possibility that the group a student is assigned to helps less than another would have. For reviewers: that something said in an interview identifies a person or an employer.
 
 **Status.** Not submitted. No recruitment, no data, no partner agreement.
 
 ### Open questions the ethics office must decide
 
-1. **Which review applies** to each part (reviewer interviews, the vignette exercise, the student field study), and whether they are one protocol or several.
-2. **Audio recording.** Whether to record at all. The interview guide was first drafted for written notes only. If recording is allowed: where it is stored, for how long, and when it is destroyed.
-3. **De-identified interview notes in a public repository.** One draft of this study allows coded, de-identified rows in the public repository after a second-person check. Another forbids any real row there. Which rule applies, and what "de-identified" must mean for a small professional community where a case may be recognizable from its details.
-4. **Sending out the unchanged version.** Whether it is acceptable for about half of a student's committed applications to go out with unchanged materials when a version believed, but not known, to be better exists; and whether allowing students to exclude any posting is a sufficient safeguard.
-5. **Employers.** Employers receive real, truthful applications and are not told that which version they receive was decided at random. Whether employers are research participants; whether their consent, notification, or a waiver is needed; and whether using their interview-selection decisions as the outcome changes the answer.
-6. **Release of platform records.** What written consent must cover; whether the document attached to an application may be exported and compared; and who holds the released records.
-7. **Advisors.** Advisors may recommend the study. Whether a recommendation from an advisor a student depends on creates pressure to enroll, and what wording or separation prevents it.
-8. **Students as a group that may feel obliged.** Whether any member of the research team teaches, grades, supervises, or employs potential participants, and how that is handled.
-9. **The truthfulness sign-off.** Whether a student's confirmation that every line is true is enough, or whether a further check is needed that the tool has not added anything untrue.
-10. **Fairness between applicants.** A treated application may win an interview slot that another applicant would otherwise have had, possibly another participant. Whether this needs to be disclosed or limited.
-11. **Self-reported outcomes.** Invitations outside the platform are reported by the student. Whether any verification is appropriate, and what it would require of students.
-12. **Follow-up into a second recruitment period.** Whether consent at the start covers it or must be renewed.
-13. **Withdrawal.** What is removed and what is kept when a student or reviewer withdraws, and the last point at which withdrawal is possible.
-14. **Statements about possible discrimination.** If a reviewer describes a decision that turned on something unrelated to qualifications, how it is recorded, and whether any duty to report arises.
-15. **Compensation** for reviewers and for students, and whether it could be coercive for students.
-16. **What participants are told afterward** about which of their applications were treated, and about results.
-17. **Naming the partner.** Whether and when the partner institution may be named in consent materials and in public documents.
+**All parts**
+
+1. **Which review applies** to each part (reviewer interviews, the vignette exercise, the four-group student study), and whether they are one protocol or several.
+2. **Naming the partner.** Whether and when the partner institution and its staff may be named in consent materials and in public documents.
+3. **Compensation** for reviewers and for students, and whether it could be coercive for students.
+
+**Reviewer interviews and the vignette**
+
+4. **Audio recording.** Whether to record at all. The interview guide was first drafted for written notes only. If recording is allowed: where it is stored, for how long, and when it is destroyed.
+5. **De-identified interview notes in a public repository.** One draft of this study allows coded, de-identified rows in the public repository after a second-person check. Another forbids any real row there. Which rule applies, and what "de-identified" must mean in a small professional community where a case may be recognizable from its details.
+6. **Statements about possible discrimination.** If a reviewer describes a decision that turned on something unrelated to qualifications, how it is recorded, and whether any duty to report arises.
+7. **The queue condition.** Whether recording which fictional applications a reviewer opens, and where they stop, needs to be explained in more detail than the script gives.
+
+**The four-group student study**
+
+8. **Students who may feel obliged.** Whether any member of the research team teaches, grades, supervises, advises, or employs potential participants, and how that is handled. The proposed team includes co-op faculty and staff.
+9. **Who delivers the support and who collects the outcomes.** If advisors deliver the offered support, they will know each student's group. Whether outcome collection must be done by someone who does not, and whether advisors are told a student's group at all.
+10. **Fairness between groups.** Whether it is acceptable to offer different support to different students when the team has a hypothesis about which helps; whether students in the general-planning group are offered the other support afterward.
+11. **Fairness between applicants.** A supported student may win an interview that another student, possibly another participant, would otherwise have had. Whether this needs to be disclosed.
+12. **Self-reported outcomes and corroboration.** What records may be checked, for whom, with what consent, and who holds them.
+13. **The role-relevant task.** Whether the task and its score could be seen as an assessment, and what students are told about how it is used.
+14. **Sensitive baseline items.** Whether work-authorization status may be asked and stored, given its bearing on interview access.
+15. **Follow-up beyond eight weeks.** Whether consent at the start covers any later follow-up or must be renewed.
+16. **Withdrawal.** What is removed and what is kept when a student or reviewer withdraws, and the last point at which withdrawal is possible.
+17. **What participants are told afterward** about results.
+
+**Only if the later application-level experiment goes ahead**
+
+18. **Sending out the unchanged version.** Whether it is acceptable for about half of a student's committed applications to go out with unchanged materials when a version believed, but not known, to be better exists.
+19. **Employers.** Employers would receive real, truthful applications without being told that the version was decided at random. Whether employers are research participants, and whether consent, notification, or a waiver is needed.
+20. **Release of platform records and attached documents.**
+21. **The truthfulness sign-off.** Whether a student's confirmation that every line is true is enough.
 
 ### What is not in this file
 

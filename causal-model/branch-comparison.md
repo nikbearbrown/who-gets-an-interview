@@ -257,6 +257,8 @@ Both validation plans describe a field study that compares an offer of structure
 
 `main` now describes a different comparison (`methods/paper-2-living-models.md`, step 4; `methods/3-3-2-interventions.md`, "Evaluation"; `README.md`): both groups keep usual services and the same AI support, and the randomized offer is a 3-3-2 time-allocation plan against application-focused planning under equal time. The primary outcome is still at least one completed interview per student in eight weeks.
 
+**Update, later on 2026-12-01:** the Letter of Inquiry was added to `main` and describes a four-group study. This branch's validation plan has been aligned to it. See [loi-reconciliation.md](loi-reconciliation.md).
+
 The review dated 2026-12-01 proposes a third design (a study slice randomized by posting, plus student-level arms, with invitation as the outcome). The three are compared in `causal-model/loi-reconciliation.md`.
 
 ## Decisions this comparison leaves open

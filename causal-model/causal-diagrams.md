@@ -1,6 +1,6 @@
 # Two competing causal diagrams
 
-**Status:** draft v0.3.0, 2026-12-01. Not reviewed by the study leads. Every arrow below is an assumption or an open question. No arrow is supported by real evidence yet, because no interview has been run.
+**Status:** draft v0.3.1, 2026-12-01. Not reviewed by the study leads. Every arrow below is an assumption or an open question. No arrow is supported by real evidence yet, because no interview has been run.
 
 ## Summary
 
@@ -15,7 +15,7 @@ Both diagrams keep three kinds of things apart: signals an applicant can change,
 
 Node names and edge codes follow the scheme on `main` (`examples/fictional-edge-register.tsv`): snake_case node names and edge codes F01, F02, and so on. The earlier letter codes are mapped in [code-crosswalk.md](code-crosswalk.md). The node table and both diagrams are generated from [nodes.tsv](nodes.tsv) and [edge-register.tsv](edge-register.tsv) by `tools/render.py`.
 
-The field study was first drafted as a test of an offer of help, which could rise or fall under either model. It has been redesigned to change one thing per arm. See [validation-plan.md](validation-plan.md), section 3.
+The field study follows the Letter of Inquiry: four groups, three offers. Each offer works through several arrows, so the study tests offers, not single arrows, and its results are consistent with either model. See [validation-plan.md](validation-plan.md), section 3.
 
 ## Things in the diagrams
 
@@ -52,7 +52,7 @@ Shapes carry the class, so the diagrams do not depend on color.
 | `unmeasured_traits` | For example persistence; not observed and not drawn | Not observed | Not drawn |
 | `non_qualification_cues` | Anything a reviewer may react to that is not a qualification; not drawn; never a lever | Not observed | Not drawn |
 | `evidence_noticed` | The reviewer notices the evidence while reading (node name from main) | Intermediate step | Pill |
-| `evidence_created` | Making new evidence of ability: portfolio work, a hackathon project. Slow: takes weeks and may reach employers only in the next cycle | Applicant can change | Rounded |
+| `evidence_created` | Making new evidence of ability: role-relevant practice and a portfolio piece. Slow: takes weeks | Applicant can change | Rounded |
 | `evidence_presentation` | Whether and how genuine evidence appears in one application. Differs from tailoring, which is wording matched to a posting | Applicant can change | Rounded |
 | `networking_activity` | Conversations the applicant chooses and conducts that may lead to a referral or direct contact | Applicant can change | Rounded |
 | `queue_position` | Time of arrival relative to when and how the employer reviews | Intermediate step | Pill |
@@ -64,11 +64,11 @@ Usual co-op services are available to everyone in the proposed study, so they ar
 
 ### Four additions in version 0.3.0
 
-Four things were added to both models to match the layers of the revised field study (see [validation-plan.md](validation-plan.md), section 3). **Every arrow that touches them has the status `hypothetical`: it is unsupported by any evidence and was added from the study design alone.**
+Four things were added to both models. Three correspond to the interventions in the Letter of Inquiry's four-group field study (see [validation-plan.md](validation-plan.md), section 3): evidence creation to group 2, presentation to group 3, and route to group 1. The fourth, queue position, corresponds to the arrival-order condition in the vignette. **Every arrow that touches them has the status `hypothetical`: it is unsupported by any evidence and was added from the study design alone.**
 
 | Layer | Node | What it is | How the two models differ |
 |---|---|---|---|
-| Evidence creation | `evidence_created` | Making new evidence: portfolio work, a hackathon project | Same in both: over a cycle or more, it becomes something held (F41, F42) |
+| Evidence creation | `evidence_created` | Making new evidence: role-relevant practice and a portfolio piece | Same in both: over a cycle or more, it becomes something held (F41, F42) |
 | Presentation | `evidence_presentation`, `evidence_noticed` | Whether and how genuine evidence appears in one application, and whether the reviewer notices it | Model A: presentation leads to noticing, and noticing to judgment (F45 to F47). Model B: presentation is drawn but leads nowhere |
 | Route | `networking_activity` | Conversations that may produce a referral or direct contact | Same arrow into `referral_or_contact` in both (F48). Only Model B draws a referral getting an application read (F26) |
 | Queue position | `queue_position` | Time of arrival relative to when and how the employer reviews | Both draw timing and the screening process setting the position (F49, F50). Only Model B draws position deciding whether the application is read (F51) |
@@ -77,7 +77,7 @@ Evidence creation is something an applicant can change, but slowly. It does not 
 
 `evidence_noticed` is the node name used on `main` (edges F01 and F02). `main`'s `evidence_line_placement` is one specific form of `evidence_presentation`.
 
-**The intervention nodes are out of date.** `help_offered` and `help_used` were drawn for a field study that compared an offer of AI-assisted help with usual services. Under the revised design every participant uses the tool, so `help_offered` no longer separates any two groups. The nodes are kept until the study leads settle the field design. See [loi-reconciliation.md](loi-reconciliation.md).
+**The intervention nodes are out of date.** `help_offered` and `help_used` were drawn for a field study that compared an offer of AI-assisted help with usual services. In the letter's design every group has the same AI assistance, and what is assigned is one of three kinds of support. The nodes are kept for now; replacing them with one offer node per group is a change for the next version.
 
 ## Model A: the reader decides
 
@@ -278,7 +278,7 @@ For application 1:
 
 Between applications 1 and 2, R changed two things at once: timing and tailoring. Both models explain the pair equally well. This is the general problem: the same observed results fit more than one diagram (*Living Models*, Chapter 7).
 
-What would separate them is an application that changes one and not the other: early with a general résumé, or late with a reworded one. A controlled vignette can vary rewording with the facts held fixed, and in its queue condition it can vary arrival position independently of content. It cannot say how often real queues close early. The field study's coin flip per posting varies presentation with timing held equal. See [validation-plan.md](validation-plan.md).
+What would separate them is an application that changes one and not the other: early with a general résumé, or late with a reworded one. A controlled vignette can vary rewording with the facts held fixed, and in its queue condition it can vary arrival position independently of content. It cannot say how often real queues close early. A later application-level experiment, if it runs, would vary presentation with timing held equal. See [validation-plan.md](validation-plan.md).
 
 ### What applications 3 and 4 show
 

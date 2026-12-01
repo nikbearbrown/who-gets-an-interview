@@ -1,6 +1,6 @@
 # Evidence register
 
-**Register version:** 0.3.0 (2026-12-01)
+**Register version:** 0.3.1 (2026-12-01)
 **Status:** draft. Not reviewed by the study leads.
 
 ## Summary
@@ -22,7 +22,7 @@ To regenerate the tables after editing a TSV file: `python3 causal-model/tools/r
 | Status | Meaning |
 |---|---|
 | `assumed` | Drawn by the analyst from the study's premise. No evidence yet. |
-| `hypothetical` | Added from the field-study design in version 0.3.0. Unsupported by any evidence. No more established than `assumed`; marked separately so the later additions can be told apart. |
+| `hypothetical` | Added from a draft field-study design in version 0.3.0. Unsupported by any evidence. No more established than `assumed`; marked separately so the later additions can be told apart. |
 | `disputed` | The two models disagree, or reviewed expert rows conflict. |
 | `unknown` | Existence, direction, or sign is open and neither model commits. |
 | `expert_reported` | At least two experts from different vantage points report it in reviewed rows, with scope stated. This means "experts say so," not "true." |
@@ -99,11 +99,11 @@ These three are copied from `main` so that this register is a superset of it. Th
 | F17 | `scheduling_response` → `interview_completed` | `assumed` | invited applicants | experts saying invited applicants essentially always interview |
 | F18 | `scheduling_and_requisition` → `interview_completed` | `assumed` | invited applicants | same as F17 |
 | F19 | `help_offered` → `help_used` | `assumed` | students offered the help | offer has no effect on use |
-| F41 | `evidence_created` → `prior_relevant_experience` | `hypothetical` | over a cycle or more, not within one application | student-level arm with support for evidence creation, measured over two cycles |
+| F41 | `evidence_created` → `prior_relevant_experience` | `hypothetical` | over a cycle or more, not within one application | four-group study, group 2 against the comparison group; tests the offer, not this arrow alone |
 | F42 | `evidence_created` → `skills_held` | `hypothetical` | over a cycle or more, not within one application | same as F41 |
-| F43 | `prior_relevant_experience` → `evidence_presentation` | `hypothetical` | evidence must exist before it can be presented | nested design: whether presentation matters more where real evidence exists |
-| F44 | `help_used` → `evidence_presentation` | `hypothetical` | the first treatment of the application-level layer; the participant signs off that every line is true | tool log; comparison of the attached document with the frozen versions |
-| F48 | `networking_activity` → `referral_or_contact` | `hypothetical` | networking may or may not produce a referral | student-level arm with support for structured networking; referral flag on invitations |
+| F43 | `prior_relevant_experience` → `evidence_presentation` | `hypothetical` | evidence must exist before it can be presented | blind-scored task in the four-group study; a later application-level experiment |
+| F44 | `help_used` → `evidence_presentation` | `hypothetical` | group 3's tailoring support; and the treatment in the later application-level experiment, where the participant signs off that every line is true | tool log; comparison of the attached document with the frozen versions |
+| F48 | `networking_activity` → `referral_or_contact` | `hypothetical` | networking may or may not produce a referral | four-group study, group 1 against the comparison group, with referrals recorded; tests the offer, not this arrow alone |
 | F49 | `application_timing` → `queue_position` | `hypothetical` | all applications | time from posting opening to submission |
 | F50 | `screening_process` → `queue_position` | `hypothetical` | review mode decides what a position means: as applications arrive, in batches, or after a deadline | interview reading-mode questions; timestamps where stored |
 <!-- END:edges-both -->
@@ -120,7 +120,7 @@ Model A also assumes that every application that passes the eligibility rules is
 | F22 | `help_used` → `tailoring` | `disputed` | depends on what the help contains | specification of the help; measured change in applications |
 | F23 | `help_used` → `clarity_and_format` | `disputed` | depends on what the help contains | same as F22 |
 | F24 | `applicant_pool` → `invite` | `assumed` | Model A: the pool sets how high the bar is | how reviewers describe deciding: good enough, or the best few |
-| F45 | `evidence_presentation` → `evidence_noticed` | `hypothetical` | Model A: applications that are read. Model B: no such arrow. Main's F01 is the placement-specific form | application-level coin flip; vignette |
+| F45 | `evidence_presentation` → `evidence_noticed` | `hypothetical` | Model A: applications that are read. Model B: no such arrow. Main's F01 is the placement-specific form | vignette; later application-level experiment |
 | F46 | `read_by_person` → `evidence_noticed` | `hypothetical` | an application must be read for evidence to be noticed | process description |
 | F47 | `evidence_noticed` → `judged_fit` | `hypothetical` | Model A only. Main's F02 draws evidence_noticed to invite directly | same as F45 |
 <!-- END:edges-a -->
@@ -181,6 +181,11 @@ These are listed so the study leads can decide whether to approve them. None has
 The branch `study-design-grok` lists further sources with DOIs in `methods/paper-2-references.md`. See [branch-comparison.md](branch-comparison.md).
 
 ## Changelog
+
+### 0.3.1 (2026-12-01)
+
+- Wording only. The "what would settle it" text for F41, F43, F44, F45 and F48 now refers to the four-group field study in the Letter of Inquiry, and no longer to arms that the letter does not contain (a hackathon arm, an early-application arm, a second cycle). Basis: the study lead's instruction to align this folder to the letter.
+- No node or edge added, removed, or reversed. No status changed. No real evidence.
 
 ### 0.3.0 (2026-12-01)
 
