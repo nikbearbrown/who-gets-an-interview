@@ -85,7 +85,7 @@ What remains open:
 
 - Human-subjects review must be settled before any interview. Consent wording is drafted in [human-subjects-draft.md](human-subjects-draft.md) and has not been submitted to anyone.
 - The Letter of Inquiry was not found on `main`. The field design here, the one on `main`, and the original brief differ on what is tested and on the outcome. See [loi-reconciliation.md](loi-reconciliation.md).
-- The revised field study measures invitation. Whether a completed interview within eight weeks is still a required outcome is undecided.
+- Decided 2026-12-01: a completed interview within eight weeks remains a required outcome of the field study, with invitation reported beside it (validation plan, section 3.0). Completion is partly self-reported, and whether the partner's platform records it is unconfirmed.
 - Five rules contradict the other draft branch and need a decision. See [branch-comparison.md](branch-comparison.md).
 - Public source approval.
 - A pilot of the guide using fictional scripts.

@@ -10,9 +10,9 @@ Three kinds of evidence can bear on the causal model. Each can carry a different
 |---|---|---|
 | **Expert interviews** | What experts believe the steps are, in what order, where the gates are, and where experts with different vantage points disagree | That any arrow is real; how large anything is; anything about applications the expert never saw |
 | **Controlled vignette** | Whether changing one thing on a fictional application, with everything else fixed, changes reviewers' stated judgment; and, in a queue condition, whether arrival position changes who is opened and invited inside the vignette | How often real employer queues close early; anything that depends on real stakes; anything about completing an interview |
-| **Field outcomes** | Whether one change to how genuine evidence is presented changes the employer's invitation decision; whether support for building evidence, networking, or applying early changes invitations | Whether the job-search tool works (everyone has it); anything about applications outside the study slice; how often real queues close early; whether an interview was completed, unless that is recorded separately |
+| **Field outcomes** | Whether one change to how genuine evidence is presented changes the employer's invitation decision; whether support for building evidence, networking, or applying early changes invitations | Whether the job-search tool works (everyone has it); anything about applications outside the study slice; how often real queues close early |
 
-The field study was first drafted as a test of **an offer** of AI-assisted help, which could not confirm any single arrow because an offer works through many routes at once. It has been redesigned (section 3) so that **one thing changes per arm**: a coin flip per posting, inside a fixed slice of each participant's own search, decides which of two frozen versions of an application is submitted. That design can bear on one arrow. A second layer assigns participants at random to support for one activity (building evidence, networking, applying early). Every participant uses the job-search tool, so the tool is not evaluated. The question is what moves invitations once everyone has AI-polished materials. The design gives up the earlier outcome, the share of students completing an interview in eight weeks, unless completion is recorded separately.
+The field study was first drafted as a test of **an offer** of AI-assisted help, which could not confirm any single arrow because an offer works through many routes at once. It has been redesigned (section 3) so that **one thing changes per arm**: a coin flip per posting, inside a fixed slice of each participant's own search, decides which of two frozen versions of an application is submitted. That design can bear on one arrow. A second layer assigns participants at random to support for one activity (building evidence, networking, applying early). Every participant uses the job-search tool, so the tool is not evaluated. The question is what moves invitations once everyone has AI-polished materials. The design gives up the earlier outcome, the share of students completing an interview in eight weeks, A completed interview within eight weeks is kept as the required outcome (section 3.0), with invitation reported beside it.
 
 Throughout, the three classes stay separate (what an applicant can change, what they already hold, what the employer controls), and being invited (`invite`) stays separate from completing an interview (`interview_completed`).
 
@@ -152,6 +152,26 @@ This section was rewritten on 2026-12-01 to follow the study lead's review of th
 
 The partner is not named. Its system is called "the partner's job platform." Nothing below has been agreed with any partner, and every dependence on the partner is marked **unconfirmed**.
 
+### 3.0 Outcomes: a completed interview within eight weeks is kept
+
+**Decided by the study lead on 2026-12-01: a completed interview within eight weeks remains a required outcome of the field study.** Invitation is measured as well, and the two are never merged.
+
+| Outcome | Unit | Where it comes from | Used for |
+|---|---|---|---|
+| **Completed at least one interview within eight weeks** | Participant | Tool log or diary, collected the same way in every arm. *Unconfirmed: whether the partner's job platform records that an interview took place* | **The required outcome.** Compared across student-level arms, for every participant assigned |
+| Invited to at least one interview within eight weeks | Participant | Platform status where available, plus the log or diary for other channels, with a referral flag | Reported beside completion, never in place of it |
+| Interview completed for this posting within eight weeks of applying | Application | Tool log or diary, linked to the posting | Application-level layer, reported for every assigned application |
+| Invited for this posting | Application | The partner's job platform: interview-selection status | Application-level layer |
+| Invitations and completed interviews in the following cycle | Participant | Tool log or diary | Secondary, for evidence-creation arms only |
+
+Three consequences:
+
+- **The eight-week count starts at a point fixed in advance** and is the same for every arm: enrollment for participant-level outcomes, submission for application-level outcomes.
+- **The window can hide a real invitation.** An interview that takes place after the eighth week counts as not completed, even if the invitation came in time. Invitation is reported beside completion so that this can be seen.
+- **Completion is partly self-reported.** The platform status covers the invitation. Whether the interview took place usually comes from the participant. The same prompts and schedule are used in every arm, and "no report" is recorded as unknown, never as "no interview."
+
+The coin flip per posting happens inside each participant, so it cannot change a participant-level share between two groups. The participant-level required outcome is therefore compared across the **student-level arms**. The application-level layer reports its own completion outcome, per application.
+
 ### 3.1 The application-level layer: a study slice inside each participant's search
 
 **The question.** When one thing about how an application presents genuine evidence is changed, and everything else about the applicant and the posting stays the same, does the employer's invitation decision change?
@@ -225,7 +245,7 @@ The arithmetic treats applications as independent, at the conventional settings 
 
 #### Limits of this layer
 
-1. **It measures invitation, not a completed interview.** The platform status is the invitation. Whether the interview took place, and when, should be recorded separately wherever it can be, and never merged with invitation. As written, this layer does not answer the question "does the share completing an interview in eight weeks rise?"
+1. **The platform gives the invitation, not the interview.** Whether the interview took place within eight weeks comes from the tool log or diary and is partly self-reported. Both are reported for every assigned application and are never merged (section 3.0).
 2. **It is a comparison between a participant's own applications.** It says whether the treated version does better than the same person's unchanged materials. It does not say how participants compare with non-participants.
 3. **Competition for the same slots (OQ3).** A treated application may win a slot that another applicant, possibly another participant's control application, would have had. The result is an advantage for the treated version over the alternative. It is not the gain there would be if every applicant used it.
 4. **Only included kinds of postings.** See the exclusion rule.
@@ -256,10 +276,10 @@ Participants are assigned at random to **encouragement and support** for one act
 #### What is measured
 
 - **What each participant actually did.** The tool log records activity. It gives the take-up measure for the same two results as in the application-level layer: the effect of being assigned the support, and the effect of doing the activity (the first divided by the difference in take-up between the assigned group and the comparison group, under the assumption that assignment affects invitations only through the activity).
-- **The outcome: interview invitations through any channel,** from the tool log or a participant diary, each with a **referral flag**. Networking often produces referrals that bypass the partner's platform entirely, so platform status alone would miss the effect. This outcome is partly self-reported, and must be collected the same way in every arm.
+- **Interview invitations through any channel,** from the tool log or a participant diary, each with a **referral flag**. Networking often produces referrals that bypass the partner's platform entirely, so platform status alone would miss the effect. This outcome is partly self-reported, and must be collected the same way in every arm.
 - **Two cycles.** Invitations are measured over the recruitment cycle and the next one. A portfolio built during one recruitment window may not reach employers until the following cycle, and a one-cycle measurement would understate it.
 - **Event availability.** Which hackathons or events were open during the window is recorded. Participation depends on what exists, and an arm cannot be read without knowing what was available.
-- **Completed interviews,** recorded separately from invitations wherever possible, and never merged with them.
+- **The required outcome: at least one completed interview within eight weeks of enrollment,** per participant, compared across arms for everyone assigned. Invitations are reported beside it (section 3.0).
 
 #### Planning assumptions for size
 
@@ -308,11 +328,12 @@ The question the study does answer is: **once everyone has AI-polished materials
 5. **Reading "no update" as "not invited."**
 6. **Reading a small difference as "presentation does not matter."** It may mean many applications were never read.
 7. **Reading the queue measurement as an effect of timing.**
-8. **Carrying the planning assumptions into any result, register entry, or diagram.**
-9. **Describing any result as showing that the tool works.** Everyone has the tool.
-10. **Comparing participants who did an activity with those who did not.** Only the comparison by assigned arm is protected.
-11. **Counting only platform invitations in the student-level layer.** Referrals bypass the platform.
-12. **Measuring evidence creation over one cycle only.**
+8. **Treating the eight-week window as neutral.** A late invitation with an interview after the window counts as not completed. Report invitation beside completion.
+9. **Carrying the planning assumptions into any result, register entry, or diagram.**
+10. **Describing any result as showing that the tool works.** Everyone has the tool.
+11. **Comparing participants who did an activity with those who did not.** Only the comparison by assigned arm is protected.
+12. **Counting only platform invitations in the student-level layer.** Referrals bypass the platform.
+13. **Measuring evidence creation over one cycle only.**
 
 ## 4. Observations that would separate the two models
 
@@ -335,7 +356,7 @@ Stated in advance, in words. None of these is available now.
 | Support for applying early raises invitations | Consistent with Model B. Support is not the same as timing, so not proof of F25 or F51 | Field, student-level layer |
 | Support for networking raises invitations, mostly flagged as referrals | The route layer matters; fits F26 or F36, and cannot tell them apart | Field, student-level layer |
 | Presentation helps more in the portfolio arm than in the comparison group | Presentation depends on evidence existing (F43) | Field, nested; exploratory at pilot size |
-| Invitations rise but completed interviews do not | Neither, but points at the invitation-to-interview steps | Field |
+| Invitations rise but completed interviews within eight weeks do not | Neither, but points at the invitation-to-interview steps and at the window | Field |
 
 ## 5. Order of work
 
@@ -351,7 +372,6 @@ Stated in advance, in words. None of these is available now.
 ## Open items for the study leads
 
 - Supply the Letter of Inquiry so section 3 can be reconciled with it, and decide which field design the study follows (see [loi-reconciliation.md](loi-reconciliation.md)).
-- Decide whether a completed interview is still a required outcome. Section 3 measures invitation.
 - Decide which student-level arms run. The planning figures support one or two, not four.
 - Decide whether the study may be described anywhere as an evaluation of AI-assisted help. As designed, it is not one.
 - Confirm with the partner, when that is possible, each item marked unconfirmed in section 3.

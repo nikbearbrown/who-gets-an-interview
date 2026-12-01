@@ -25,6 +25,10 @@ When the LOI is placed on `main`, or its text is supplied, this file should be r
 
 ---
 
+## Decision recorded after this report
+
+**2026-12-01, study lead:** a completed interview within eight weeks remains a required outcome of the field study. The validation plan now carries it as the required participant-level outcome (section 3.0), with invitation reported beside it. This removes the disagreement described under "Outcomes" below between R and the other two descriptions. The disagreement about what is randomized remains.
+
 ## Differences, by topic
 
 "Would need to change" names the document that would have to move for the pair to agree. It does not say which should.

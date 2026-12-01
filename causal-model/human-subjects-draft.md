@@ -137,7 +137,7 @@ The field study design here is the layered one in the validation plan. It differ
 > - when you submitted each application;
 > - your activity in the tool, such as `[what is logged]`;
 > - invitations to interview that you tell it about, from any source, and whether each came through a referral;
-> - `[whether you completed each interview, and when]`.
+> - whether each interview took place, and when. We ask this for eight weeks after you enroll.
 >
 > The tool sees only what passes through it. `[What the tool does not log.]`
 
@@ -209,7 +209,7 @@ The field study design here is the layered one in the validation plan. It differ
 
 **What students do.** Every student uses the same job-search tool. Each commits a fixed number of applications to the study. For each of those, two truthful versions of the application are prepared: the student's own unchanged materials, and a version with one specific change. A random draw decides which version is submitted. Students are also randomly offered, or not offered, support for one activity such as building a portfolio piece or structured networking. Nothing is required, and students not offered support keep everything they already have.
 
-**What is measured.** For the committed applications, the employer's interview-selection status on the job platform, released with the student's written consent. For the support activities, invitations through any channel as recorded by the student in the tool, over `[one / two]` recruitment periods.
+**What is measured.** The main outcome is whether each student completes at least one interview within eight weeks of enrolling, as recorded by the student in the tool. Invitations are measured as well and kept separate: for the committed applications, the employer's interview-selection status on the job platform, released with the student's written consent; for other channels, the student's record in the tool. `[Whether a second recruitment period is followed.]`
 
 **What is not done.** No fictional application is sent to any real employer. No applicant states anything untrue. No student is denied any existing service. No individual is scored, ranked, or predicted. No record that identifies a person or an employer is published.
 
