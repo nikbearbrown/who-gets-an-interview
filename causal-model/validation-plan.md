@@ -9,7 +9,7 @@ Three kinds of evidence can bear on the causal model. Each can carry a different
 | Evidence | What it can establish | What it cannot |
 |---|---|---|
 | **Expert interviews** | What experts believe the steps are, in what order, where the gates are, and where experts with different vantage points disagree | That any arrow is real; how large anything is; anything about applications the expert never saw |
-| **Controlled vignette** | Whether changing one thing on a fictional application, with everything else fixed, changes reviewers' stated judgment | Anything that depends on a real queue, real slots, or real stakes; anything about completing an interview |
+| **Controlled vignette** | Whether changing one thing on a fictional application, with everything else fixed, changes reviewers' stated judgment; and, in a queue condition, whether arrival position changes who is opened and invited inside the vignette | How often real employer queues close early; anything that depends on real stakes; anything about completing an interview |
 | **Field outcomes** | Whether one change to how genuine evidence is presented changes the employer's invitation decision; whether support for building evidence, networking, or applying early changes invitations | Whether the job-search tool works (everyone has it); anything about applications outside the study slice; how often real queues close early; whether an interview was completed, unless that is recorded separately |
 
 The field study was first drafted as a test of **an offer** of AI-assisted help, which could not confirm any single arrow because an offer works through many routes at once. It has been redesigned (section 3) so that **one thing changes per arm**: a coin flip per posting, inside a fixed slice of each participant's own search, decides which of two frozen versions of an application is submitted. That design can bear on one arrow. A second layer assigns participants at random to support for one activity (building evidence, networking, applying early). Every participant uses the job-search tool, so the tool is not evaluated. The question is what moves invitations once everyone has AI-polished materials. The design gives up the earlier outcome, the share of students completing an interview in eight weeks, unless completion is recorded separately.
@@ -82,35 +82,67 @@ Throughout, the three classes stay separate (what an applicant can change, what 
 
 A vignette here means: reviewers who know the task is hypothetical rate or choose among **fictional** applications that differ in exactly one or two things. No fictional application is sent to a real posting, and no employer is deceived.
 
-### It can test
+The first draft of this plan had one condition, in which every application had to be read. That removes the queue, which is the whole of Model B's claim, and so tilts the vignette toward Model A. The design now has two conditions.
 
-| Arrow | How | What a result means |
+### The two conditions
+
+| | Forced-read condition | Queue condition |
 |---|---|---|
-| **F20** Tailoring → judgment | Same fictional applicant, same facts, general wording versus wording matched to the posting | Whether stated judgment moves when wording alone changes |
-| F21 Format → judgment | Same content, clear versus cluttered layout | Same, for layout |
-| **F35** Machine-sounding text → judgment | Same facts, plainly human-written versus heavily polished | Direction of any change, which could be negative |
-| F36 Referral note → judgment | Same application with and without a note that a team member suggested the applicant | Whether judgment, not just attention, moves |
-| Expert "no difference" claims | Vary the thing experts said would not matter | Whether the claim survives |
-| Gates versus judgment | Cross a held credential that fails a stated rule with strong or weak wording | Whether a rule really ends the application or is weighed against other things (assumption 1) |
-| Changeable versus held | Cross tailoring with held experience | Whether wording moves judgment only when the experience is there to describe |
+| What the reviewer sees | Fictional applications one at a time; each must be rated | A batch of fictional applications arriving in an order, as in an inbox |
+| Slots | None stated | A fixed number of interview slots, stated at the start |
+| Time | No limit | A time limit, stated at the start |
+| Stopping | Not possible | The reviewer **may stop reading once the slots are filled** |
+| What is randomized | Content: one thing changed, facts held fixed | Content, as in the other condition, **and arrival position, independently of content** |
+| What is recorded | The stated judgment for each application | Which applications were opened, in what order, where the reviewer stopped, and which were invited |
 
-### It cannot test
+**Arrival position is randomized independently of content.** Any application is equally likely to appear early or late whatever it says, so position and content cannot be mistaken for each other. The same fictional applications are used in both conditions.
+
+**The forced-read condition is kept as the comparison.** It shows what reviewers do with content when they must read it. The queue condition shows what happens to the same content when reading is optional and slots are limited. Reviewers are assigned to a condition at random, or see both in a random order; which is better is a pilot question.
+
+### What each condition can test
+
+| Arrow | Forced-read condition | Queue condition |
+|---|---|---|
+| **F20** `tailoring` → `judged_fit` | Yes: same fictional applicant and facts, general wording against wording matched to the posting | Yes, among applications the reviewer opened |
+| F21 `clarity_and_format` → `judged_fit` | Yes: same content, clear against cluttered layout | Yes, among those opened |
+| F45, F47 `evidence_presentation` → `evidence_noticed` → `judged_fit` | Yes: same facts, project evidence surfaced or not | Yes, among those opened |
+| **F35** machine-sounding text → `judged_fit` | Yes; the direction could be negative | Yes, among those opened |
+| F36 referral note → `judged_fit` | Yes: with and without a note that a team member suggested the applicant | Yes; also whether a note changes what gets opened (F26) |
+| **F51** `queue_position` → `read_by_person` | **No.** Everything is read | **Yes, inside the vignette:** whether applications placed later are opened less often |
+| F28 `interview_slots` → `read_by_person` | No | Yes, inside the vignette: whether reviewers stop once slots are filled |
+| Position → invitation | No | Yes, inside the vignette: whether the same application is invited less often when it arrives later |
+| Does content still matter when reading is optional? | No | Yes: whether a strong late application is ever reached |
+| Expert "no difference" claims | Yes: vary the thing experts said would not matter | Yes |
+| Gates against judgment | Yes: cross a held credential that fails a stated rule with strong or weak wording | Yes |
+| Changeable against held | Yes: cross tailoring with held experience | Yes |
+
+### What the queue condition tests, and what it does not
+
+**It tests whether arrival position changes invitations inside the vignette.** If reviewers given limited slots and limited time stop before the end, and later applications are invited less often whatever they say, then the behavior Model B describes is something reviewers do when the situation allows it.
+
+**It cannot estimate how often real employer queues close early.** The number of slots, the time limit, the size of the batch, and the permission to stop are all set by the researcher. A reviewer who stops in the vignette shows that stopping happens under those settings. That says nothing about how many real postings have those settings, how many real applications go unread, or how much an applicant would gain from applying earlier. Those are questions about real employers, and only field records can bear on them (see the queue measurement in section 3.1).
+
+### What neither condition can test
 
 | Limit | Why it matters here |
 |---|---|
-| **F25 Timing → being read** | In a vignette every application is read. The task removes the queue, which is the whole of Model B's claim. **A vignette is therefore tilted toward Model A.** A vignette showing that tailoring moves judgment does not show Model A is right. It shows that one arrow exists among applications that are read. |
-| Slots, the pool, and the internal pipeline (`interview_slots`, `internal_pipeline`, `applicant_pool`) | No real scarcity |
-| Real stakes | A reviewer rating fictional people has nothing to lose and may behave as they think they should |
+| How often real queues close early | Set by the researcher in the vignette; see above |
+| Real stakes | A reviewer rating fictional people has nothing to lose and may behave as they think they should. In the queue condition a reviewer may read on, or stop, because they are being watched |
+| The real pool and internal pipeline (`applicant_pool`, `internal_pipeline`) | No real scarcity and no returning students |
 | Parsing software (F34) | That needs a technical test, not a human rater |
 | Completion (`interview_completed`) | No interview follows a vignette |
-| The help itself | A vignette varies a signal, not the offer of help |
-| Loops (OQ2, OQ4) and competition between students (OQ3) | One-shot ratings have no time and no rivals |
+| The job-search tool | A vignette varies a signal, not the use of a tool |
+| Loops (OQ2, OQ4) and competition between real students (OQ3) | One sitting has no time and no real rivals |
+| Evidence creation and networking | These take weeks and happen outside any application |
 
 ### Design notes
 
-- All materials fictional, built by the study team, and labeled as such to reviewers.
+- All materials are fictional, built by the study team, and labeled as such to reviewers.
+- The queue settings (slots, time limit, batch size) should be chosen to resemble what experts described in the interviews, and reported as settings, not as facts about employers.
+- Vary the settings if resources allow (for example, few slots against many). A result that appears only under one setting should be reported with that setting.
+- Record, in the queue condition, the review mode each reviewer says they use in their real work (`review_mode`). A reviewer who always reads everything after a deadline may treat the queue differently from one who reads as applications arrive.
 - Decide the comparisons and the reading of each possible result **before** collecting anything, and write them down in the repository.
-- Report results as direction and scope on the vignette's own scale: "reviewers rated the matched version higher, among applications with the relevant experience." Do not convert a vignette result into a statement about real invitation rates or about what any applicant should expect.
+- Report results as direction and scope on the vignette's own scale: "reviewers rated the matched version higher, among applications with the relevant experience"; "in the queue condition, applications placed in the last third were opened less often." Do not convert a vignette result into a statement about real invitation rates, real queues, or what any applicant should expect.
 - A vignette result moves an arrow to `vignette_tested`. It does not make it `field_tested`.
 - Whether reviewers can be recruited, and under what review, is not settled and is not assumed here.
 
@@ -291,7 +323,10 @@ Stated in advance, in words. None of these is available now.
 | Process owners describe eligible applications that were never opened | B (against A's assumption) | Interview, reported as belief with scope |
 | Process owners describe every eligible application being read before any decision | A (against B's central arrow) | Interview |
 | Reviewers and advisors disagree on timing, and the disagreement disappears once scope is stated | A mix: both arrows, different applications | Interview and review |
-| Wording alone moves stated judgment in a vignette | F20 exists among read applications; says nothing on F25 | Vignette |
+| Wording alone moves stated judgment in the forced-read condition | F20 exists among read applications; says nothing on F25 or F51 | Vignette |
+| In the queue condition, later applications are opened and invited less often whatever they say | Reviewers behave as Model B describes when slots and time are limited. Says nothing on how often real queues are like that | Vignette, queue condition |
+| In the queue condition, reviewers read to the end and position makes no difference | Against F51 under those settings | Vignette, queue condition |
+| Content matters in the forced-read condition and stops mattering for late applications in the queue condition | A mix: F20 holds among those read, and F51 decides who is read | Vignette, both conditions |
 | Wording alone does not move stated judgment, even with nothing to lose | Against F20, and so against A | Vignette |
 | The answer differs by employer screening process | Neither model alone; the model needs `screening_process` as a condition | Interview, then field |
 | Treated slice applications are invited more often than control ones | F20 holds with real stakes, for the kinds of postings included. Says nothing on F25 | Field, application-level layer |
@@ -307,7 +342,7 @@ Stated in advance, in words. None of these is available now.
 1. Settle human-subjects review and source approval. Nothing below starts before this.
 2. Pilot the guide with people playing experts from fictional scripts.
 3. Run interviews; code; expert review; disputed-arrow round. Register moves to 0.2.0 or later.
-4. Write down, before any vignette data exist, what will be varied and how each result will be read.
+4. Write down, before any vignette data exist, what will be varied in each condition, the queue settings, and how each result will be read.
 5. Run the vignette if feasible. Update the register.
 6. Replace the planning assumptions with the partner's real invitation rate and applications per participant.
 7. Run the field study, keeping `invite` and `interview_completed` separate.

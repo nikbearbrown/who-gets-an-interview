@@ -1,6 +1,6 @@
 # Causal model: who gets an interview?
 
-**Status:** draft v0.2.0, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
+**Status:** draft v0.3.0, 2026-12-01. Prepared for the study leads' review. Nothing here has been used with any person. No interviews have been run, no one has been contacted, and no real records are in this folder.
 
 ## Summary
 
@@ -53,7 +53,7 @@ Node names and edge codes now follow the scheme on `main` (snake_case names; F01
 
 - **Three classes of things:** signals an applicant can change within eight weeks; credentials they already hold; constraints the employer controls.
 - **Two outcomes:** being invited to interview (one application) and completing an interview within eight weeks (one student).
-- **The offer versus an arrow:** the proposed field study tests whether offering structured AI-assisted help, on top of usual co-op services, raises the share completing an interview in eight weeks. That is a test of the offer. It is not proof of any single arrow in either diagram.
+- **One change per arm:** the first draft treated the field study as a test of an offer of AI-assisted help, which could not prove any single arrow. The field study has since been redesigned so that one thing changes per arm. Every participant uses the job-search tool, so the tool itself is not evaluated. This differs from the field comparison described on `main`; see [loi-reconciliation.md](loi-reconciliation.md).
 
 ## Guardrails
 
@@ -65,23 +65,29 @@ Node names and edge codes now follow the scheme on `main` (snake_case names; F01
 
 ## The most important unresolved assumption
 
-**Whether anything an applicant can change in eight weeks alters the invitation decision once held credentials and employer constraints are fixed, and if so, whether it works through what the application says (Model A) or through whether and when it gets read (Model B).**
+**Whether anything an applicant can change alters the invitation decision once held credentials and employer constraints are fixed, and if so, whether it works through what the application says (Model A) or through whether and when it gets read (Model B).**
 
-Three reasons this is the one to watch:
+The first draft said none of the three kinds of evidence could settle this. After the study lead's review, each has been redesigned to narrow it:
 
-1. **Interviews cannot settle it.** Reviewers see only the applications that reached them, so they will tend to report that content matters. Advisors see students across employers and will tend to report that timing matters. Each may be right about what they see.
-2. **A vignette cannot settle it either.** A vignette forces every application to be read, which removes the queue. It can show that tailoring moves judgment among read applications. It cannot show whether being read is the real bottleneck.
-3. **The field study cannot settle it.** The offer could raise completed interviews through wording, timing, more applications, or better choice of postings. A positive result is consistent with both models.
+1. **Interviews** now ask every reviewer how applications are read: as they arrive, in batches, or after a deadline, and whether reading stops once slots are filled. A reviewer can report their own procedure reliably, and claims are grouped by review mode.
+2. **The vignette** now has a queue condition, with arrival order randomized, a fixed number of slots, and a time limit, beside the original forced-read condition. It tests whether position changes invitations inside the vignette.
+3. **The field study** now flips a coin per posting, inside a fixed slice of each participant's own search, between two frozen versions of an application. One thing changes per arm, so a result bears on one arrow. A descriptive queue measurement records how many applications arrived after the employer had already chosen.
 
-So the central structural question may remain open after all three kinds of evidence, unless the field design varies one route by itself or employer-side process information becomes available. That should be stated as a limit, not discovered later.
+What remains open:
+
+- **How often real queues close early.** The vignette cannot estimate it, because its settings are chosen by the researcher. The field measurement depends on a timestamp that may not be stored anywhere. That is unconfirmed.
+- **Whether a small field difference means presentation does not matter, or that many applications were never read.** Without the queue measurement these cannot be told apart.
+- **Whether timing itself changes invitations.** No arm varies timing alone. Support for applying early is assigned per participant, and support is not the same as timing.
 
 ## Open items
 
 - Human-subjects review and consent wording are not drafted and must be settled before any interview.
-- The validation plan was written without sight of the Letter of Inquiry and must be reconciled with it by the study leads.
+- The Letter of Inquiry was not found on `main`. The field design here, the one on `main`, and the original brief differ on what is tested and on the outcome. See [loi-reconciliation.md](loi-reconciliation.md).
+- The revised field study measures invitation. Whether a completed interview within eight weeks is still a required outcome is undecided.
+- Five rules contradict the other draft branch and need a decision. See [branch-comparison.md](branch-comparison.md).
 - Public source approval.
 - A pilot of the guide using fictional scripts.
-- Mermaid diagrams should be checked as rendered on GitHub once the branch is pushed.
+- The Mermaid diagrams have not been seen as rendered pictures on GitHub.
 
 ## Method source
 

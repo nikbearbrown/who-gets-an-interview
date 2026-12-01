@@ -15,7 +15,7 @@ Both diagrams keep three kinds of things apart: signals an applicant can change,
 
 Node names and edge codes follow the scheme on `main` (`examples/fictional-edge-register.tsv`): snake_case node names and edge codes F01, F02, and so on. The earlier letter codes are mapped in [code-crosswalk.md](code-crosswalk.md). The node table and both diagrams are generated from [nodes.tsv](nodes.tsv) and [edge-register.tsv](edge-register.tsv) by `tools/render.py`.
 
-The proposed field study can rise or fall under either model. It tests the offer of help, not any one arrow. See [validation-plan.md](validation-plan.md).
+The field study was first drafted as a test of an offer of help, which could rise or fall under either model. It has been redesigned to change one thing per arm. See [validation-plan.md](validation-plan.md), section 3.
 
 ## Things in the diagrams
 
@@ -278,7 +278,7 @@ For application 1:
 
 Between applications 1 and 2, R changed two things at once: timing and tailoring. Both models explain the pair equally well. This is the general problem: the same observed results fit more than one diagram (*Living Models*, Chapter 7).
 
-What would separate them is an application that changes one and not the other: early with a general résumé, or late with a reworded one. A controlled vignette can vary rewording with the facts held fixed. It cannot recreate a queue. That limit is taken up in [validation-plan.md](validation-plan.md).
+What would separate them is an application that changes one and not the other: early with a general résumé, or late with a reworded one. A controlled vignette can vary rewording with the facts held fixed, and in its queue condition it can vary arrival position independently of content. It cannot say how often real queues close early. The field study's coin flip per posting varies presentation with timing held equal. See [validation-plan.md](validation-plan.md).
 
 ### What applications 3 and 4 show
 
