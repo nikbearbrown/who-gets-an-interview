@@ -1,6 +1,6 @@
 # Evidence register
 
-**Register version:** 0.2.0 (2026-12-01)
+**Register version:** 0.3.0 (2026-12-01)
 **Status:** draft. Not reviewed by the study leads.
 
 ## Summary
@@ -11,7 +11,7 @@ The register is the record of what is known about each arrow and where that know
 - **The node list** ([nodes.tsv](nodes.tsv)).
 - **The evidence rows** ([evidence-register.csv](evidence-register.csv)): one row per coded claim, using the fields in [evidence-coding-template.md](evidence-coding-template.md).
 
-**There is still no real evidence.** All twelve rows in the CSV are fictional and exist to show the format. Every arrow's status is `assumed`, `disputed`, or `unknown`. No arrow is "supported."
+**There is still no real evidence.** All twelve rows in the CSV are fictional and exist to show the format. Every arrow's status is `assumed`, `disputed`, `unknown`, or `hypothetical`. No arrow is "supported."
 
 The register never holds effect sizes, probabilities, weights, or scores.
 
@@ -22,6 +22,7 @@ To regenerate the tables after editing a TSV file: `python3 causal-model/tools/r
 | Status | Meaning |
 |---|---|
 | `assumed` | Drawn by the analyst from the study's premise. No evidence yet. |
+| `hypothetical` | Added from the field-study design in version 0.3.0. Unsupported by any evidence. No more established than `assumed`; marked separately so the later additions can be told apart. |
 | `disputed` | The two models disagree, or reviewed expert rows conflict. |
 | `unknown` | Existence, direction, or sign is open and neither model commits. |
 | `expert_reported` | At least two experts from different vantage points report it in reviewed rows, with scope stated. This means "experts say so," not "true." |
@@ -98,6 +99,13 @@ These three are copied from `main` so that this register is a superset of it. Th
 | F17 | `scheduling_response` → `interview_completed` | `assumed` | invited applicants | experts saying invited applicants essentially always interview |
 | F18 | `scheduling_and_requisition` → `interview_completed` | `assumed` | invited applicants | same as F17 |
 | F19 | `help_offered` → `help_used` | `assumed` | students offered the help | offer has no effect on use |
+| F41 | `evidence_created` → `prior_relevant_experience` | `hypothetical` | over a cycle or more, not within one application | student-level arm with support for evidence creation, measured over two cycles |
+| F42 | `evidence_created` → `skills_held` | `hypothetical` | over a cycle or more, not within one application | same as F41 |
+| F43 | `prior_relevant_experience` → `evidence_presentation` | `hypothetical` | evidence must exist before it can be presented | nested design: whether presentation matters more where real evidence exists |
+| F44 | `help_used` → `evidence_presentation` | `hypothetical` | the first treatment of the application-level layer; the participant signs off that every line is true | tool log; comparison of the attached document with the frozen versions |
+| F48 | `networking_activity` → `referral_or_contact` | `hypothetical` | networking may or may not produce a referral | student-level arm with support for structured networking; referral flag on invitations |
+| F49 | `application_timing` → `queue_position` | `hypothetical` | all applications | time from posting opening to submission |
+| F50 | `screening_process` → `queue_position` | `hypothetical` | review mode decides what a position means: as applications arrive, in batches, or after a deadline | interview reading-mode questions; timestamps where stored |
 <!-- END:edges-both -->
 
 ### In Model A only ("the reader decides")
@@ -112,6 +120,9 @@ Model A also assumes that every application that passes the eligibility rules is
 | F22 | `help_used` → `tailoring` | `disputed` | depends on what the help contains | specification of the help; measured change in applications |
 | F23 | `help_used` → `clarity_and_format` | `disputed` | depends on what the help contains | same as F22 |
 | F24 | `applicant_pool` → `invite` | `assumed` | Model A: the pool sets how high the bar is | how reviewers describe deciding: good enough, or the best few |
+| F45 | `evidence_presentation` → `evidence_noticed` | `hypothetical` | Model A: applications that are read. Model B: no such arrow. Main's F01 is the placement-specific form | application-level coin flip; vignette |
+| F46 | `read_by_person` → `evidence_noticed` | `hypothetical` | an application must be read for evidence to be noticed | process description |
+| F47 | `evidence_noticed` → `judged_fit` | `hypothetical` | Model A only. Main's F02 draws evidence_noticed to invite directly | same as F45 |
 <!-- END:edges-a -->
 
 ### In Model B only ("the queue decides")
@@ -128,6 +139,7 @@ Model A also assumes that every application that passes the eligibility rules is
 | F31 | `help_used` → `posting_choice` | `disputed` | depends on what the help contains | same as F22 |
 | F32 | `help_used` → `application_count` | `disputed` | depends on what the help contains | same as F22 |
 | F33 | `help_used` → `application_timing` | `disputed` | depends on what the help contains | same as F22 |
+| F51 | `queue_position` → `read_by_person` | `hypothetical` | Model B: where review is as applications arrive and reading stops when slots fill. The detailed route for F25 | queue-condition vignette for stated behavior; share submitted after selections were made (descriptive only) |
 <!-- END:edges-b -->
 
 ### In neither model yet
@@ -169,6 +181,13 @@ These are listed so the study leads can decide whether to approve them. None has
 The branch `study-design-grok` lists further sources with DOIs in `methods/paper-2-references.md`. See [branch-comparison.md](branch-comparison.md).
 
 ## Changelog
+
+### 0.3.0 (2026-12-01)
+
+- **Four nodes added to both models:** `evidence_created`, `evidence_presentation`, `networking_activity`, `queue_position`. `evidence_noticed`, previously carried only as a node in `main`'s example edges, is now used in Model A.
+- **Eleven edges added, F41 to F51, all with status `hypothetical`.** Basis: the layers of the revised field study (presentation, evidence creation, route) in the study lead's review of 2026-12-01. No evidence supports any of them.
+- F25 (`application_timing` → `read_by_person`) is kept. F49 and F51 give its detailed route through `queue_position`.
+- No existing edge changed status. No real evidence.
 
 ### 0.2.0 (2026-12-01)
 

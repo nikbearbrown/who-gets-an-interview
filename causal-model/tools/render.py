@@ -76,12 +76,14 @@ def xwalk_nodes(nodes):
     out = ["| Old code | Node name now | Note |", "|---|---|---|"]
     for n in nodes:
         note = ""
-        if n["node"] in ("prior_relevant_experience", "invite"):
+        if n["node"] in ("prior_relevant_experience", "invite", "evidence_noticed"):
             note = "Name taken from `main`"
         if n["class"] == "main_example":
             note = "On `main` only. No counterpart in this branch's models at this step"
         if n["node"] == "non_qualification_cues":
             note = "Was described inside D9, with no node code. No counterpart on `main`"
+        if n["was"].startswith("(new"):
+            note = "Added after the recode. No old code"
         out.append(f"| {n['was']} | `{n['node']}` | {note} |")
     return "\n".join(out)
 

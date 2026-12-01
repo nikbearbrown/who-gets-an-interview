@@ -1,6 +1,6 @@
 # Two competing causal diagrams
 
-**Status:** draft v0.2.0, 2026-12-01. Not reviewed by the study leads. Every arrow below is an assumption or an open question. No arrow is supported by real evidence yet, because no interview has been run.
+**Status:** draft v0.3.0, 2026-12-01. Not reviewed by the study leads. Every arrow below is an assumption or an open question. No arrow is supported by real evidence yet, because no interview has been run.
 
 ## Summary
 
@@ -51,11 +51,33 @@ Shapes carry the class, so the diagrams do not depend on color.
 | `help_used` | The student uses the help | Intervention | Pill |
 | `unmeasured_traits` | For example persistence; not observed and not drawn | Not observed | Not drawn |
 | `non_qualification_cues` | Anything a reviewer may react to that is not a qualification; not drawn; never a lever | Not observed | Not drawn |
+| `evidence_noticed` | The reviewer notices the evidence while reading (node name from main) | Intermediate step | Pill |
+| `evidence_created` | Making new evidence of ability: portfolio work, a hackathon project. Slow: takes weeks and may reach employers only in the next cycle | Applicant can change | Rounded |
+| `evidence_presentation` | Whether and how genuine evidence appears in one application. Differs from tailoring, which is wording matched to a posting | Applicant can change | Rounded |
+| `networking_activity` | Conversations the applicant chooses and conducts that may lead to a referral or direct contact | Applicant can change | Rounded |
+| `queue_position` | Time of arrival relative to when and how the employer reviews | Intermediate step | Pill |
 <!-- END:nodes -->
 
 "Can change" means within the eight-week window. A skill can be learned, but not in eight weeks, so `skills_held` is held. The résumé's description of that skill can be rewritten in an afternoon, so `tailoring` is changeable. Tailoring means describing truthfully what the applicant has. Adding things the applicant does not have is fabrication, and it is outside both models.
 
 Usual co-op services are available to everyone in the proposed study, so they are background to both diagrams and are not drawn.
+
+### Four additions in version 0.3.0
+
+Four things were added to both models to match the layers of the revised field study (see [validation-plan.md](validation-plan.md), section 3). **Every arrow that touches them has the status `hypothetical`: it is unsupported by any evidence and was added from the study design alone.**
+
+| Layer | Node | What it is | How the two models differ |
+|---|---|---|---|
+| Evidence creation | `evidence_created` | Making new evidence: portfolio work, a hackathon project | Same in both: over a cycle or more, it becomes something held (F41, F42) |
+| Presentation | `evidence_presentation`, `evidence_noticed` | Whether and how genuine evidence appears in one application, and whether the reviewer notices it | Model A: presentation leads to noticing, and noticing to judgment (F45 to F47). Model B: presentation is drawn but leads nowhere |
+| Route | `networking_activity` | Conversations that may produce a referral or direct contact | Same arrow into `referral_or_contact` in both (F48). Only Model B draws a referral getting an application read (F26) |
+| Queue position | `queue_position` | Time of arrival relative to when and how the employer reviews | Both draw timing and the screening process setting the position (F49, F50). Only Model B draws position deciding whether the application is read (F51) |
+
+Evidence creation is something an applicant can change, but slowly. It does not change one application. It changes what the applicant holds by the next cycle. That is why it sits upstream of the held credentials and not beside tailoring.
+
+`evidence_noticed` is the node name used on `main` (edges F01 and F02). `main`'s `evidence_line_placement` is one specific form of `evidence_presentation`.
+
+**The intervention nodes are out of date.** `help_offered` and `help_used` were drawn for a field study that compared an offer of AI-assisted help with usual services. Under the revised design every participant uses the tool, so `help_offered` no longer separates any two groups. The nodes are kept until the study leads settle the field design. See [loi-reconciliation.md](loi-reconciliation.md).
 
 ## Model A: the reader decides
 
@@ -83,12 +105,22 @@ flowchart LR
   help_used --> tailoring
   help_used --> clarity_and_format
   applicant_pool[/"Applicant pool"/] --> invite
+  evidence_created("Evidence creation") --> prior_relevant_experience
+  evidence_created --> skills_held
+  prior_relevant_experience --> evidence_presentation("Evidence presentation")
+  help_used --> evidence_presentation
+  evidence_presentation --> evidence_noticed(["Evidence noticed"])
+  read_by_person --> evidence_noticed
+  evidence_noticed --> judged_fit
+  networking_activity("Networking") --> referral_or_contact("Referral or direct contact")
+  application_timing("Application timing") --> queue_position(["Queue position"])
+  screening_process{{"Screening process"}} --> queue_position
 ```
 <!-- END:model-a -->
 
 **In words.** Eligibility is settled by what the applicant holds and what the employer requires. Everyone who passes is read. The reviewer forms a judgment from experience and skills **and from how the application presents them**. Slots and the pool set how high the bar is. Help works by improving tailoring and clarity.
 
-**What Model A leaves out on purpose.** Timing (`application_timing`) and referral (`referral_or_contact`) have no arrow. Under Model A an application sent on the last day is read just like one sent on the first.
+**What Model A leaves out on purpose.** Timing (`application_timing`), queue position (`queue_position`) and referral (`referral_or_contact`) have no arrow into being read. They appear in the diagram and lead nowhere. Under Model A an application sent on the last day is read just like one sent on the first.
 
 ## Model B: the queue decides
 
@@ -120,12 +152,20 @@ flowchart LR
   help_used --> posting_choice
   help_used --> application_count
   help_used --> application_timing
+  evidence_created("Evidence creation") --> prior_relevant_experience
+  evidence_created --> skills_held
+  prior_relevant_experience --> evidence_presentation("Evidence presentation")
+  help_used --> evidence_presentation
+  networking_activity("Networking") --> referral_or_contact
+  application_timing --> queue_position(["Queue position"])
+  screening_process --> queue_position
+  queue_position --> read_by_person
 ```
 <!-- END:model-b -->
 
 **In words.** Eligibility works the same way. But passing does not mean being read. Whether a person ever opens the application depends on when it arrived, whether someone flagged it, how the employer screens, how many slots are left, and how many others are in line. Among those read, held experience and skills decide. Help works by changing where, how many, and how early the student applies.
 
-**What Model B leaves out on purpose.** Tailoring (`tailoring`) and clarity (`clarity_and_format`) have no arrow into the reviewer's judgment. Under Model B a truthful rewrite of the same facts does not change the decision.
+**What Model B leaves out on purpose.** Tailoring (`tailoring`), clarity (`clarity_and_format`) and evidence presentation (`evidence_presentation`) have no arrow into the reviewer's judgment. Presentation appears in the diagram and leads nowhere. Under Model B a truthful rewrite of the same facts does not change the decision.
 
 ## Where the two diagrams agree and differ
 
@@ -140,6 +180,8 @@ flowchart LR
 | More applications mean more chances at an invitation | Yes | Yes |
 | **Tailoring changes the reviewer's judgment (F20)** | **Yes** | **No** |
 | **Timing decides whether the application is read (F25)** | **No** | **Yes** |
+| Presenting genuine evidence gets it noticed, and noticing changes judgment (F45, F47) | Yes | No |
+| Queue position decides whether the application is read (F51) | No | Yes |
 | Every eligible application is read | Yes (assumed) | No |
 | Help mainly changes | What the application says | Where, how many, how early |
 

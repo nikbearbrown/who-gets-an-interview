@@ -14,7 +14,7 @@ Five things did not map cleanly and are flagged below instead of being forced.
 
 | Item | Side | What was done |
 |---|---|---|
-| `evidence_line_placement`, `evidence_noticed` (nodes in `main`'s F01 and F02) | On `main` only | Kept under their own names. This branch had no node for *where on the page* evidence sits or for *whether the reviewer noticed it*. Its nearest things were `tailoring` (wording) and `read_by_person` (the application was opened at all), and neither is the same. Not merged. `evidence_noticed` is adopted as a node when the diagrams are extended with a presentation layer (see the additions table at the end of this file). |
+| `evidence_line_placement`, `evidence_noticed` (nodes in `main`'s F01 and F02) | On `main` only at the time of the recode | Kept under their own names. This branch had no node for *where on the page* evidence sits or for *whether the reviewer noticed it*. Its nearest things were `tailoring` (wording) and `read_by_person` (the application was opened at all), and neither is the same. Not merged. `evidence_noticed` is adopted as a node when the diagrams are extended with a presentation layer (see the additions table at the end of this file). |
 | F03 `prior_relevant_experience` → `invite` | On `main` only, as a direct edge | This branch draws the same idea in two steps: F11 `prior_relevant_experience` → `judged_fit`, then F13 `judged_fit` → `invite`. F03 is kept as written on `main`. The two are not merged because F03 is a "rival path" in a specific fictional example, and F11 is a general arrow. |
 | Old A4, "every eligible application is read" | This branch only | Not an edge. It is the *absence* of edges F25 to F30 in Model A. Recorded as a stated assumption in `causal-diagrams.md`. |
 | Old D5, D7, D11, D12 (bar or rank; two loops; competition between students) | This branch only | Not single arrows, so they do not fit one-from, one-to. Kept as open questions OQ1 to OQ4. `main` has no counterpart. |
@@ -57,7 +57,11 @@ Status words were not unified. `main` uses `fictional_hypothesis` and `fictional
 | L | `unmeasured_traits` |  |
 | (in D9) | `non_qualification_cues` | Was described inside D9, with no node code. No counterpart on `main` |
 | (main) | `evidence_line_placement` | On `main` only. No counterpart in this branch's models at this step |
-| (main) | `evidence_noticed` | On `main` only. No counterpart in this branch's models at this step |
+| (main) | `evidence_noticed` | Name taken from `main` |
+| (new 0.3.0) | `evidence_created` | Added after the recode. No old code |
+| (new 0.3.0) | `evidence_presentation` | Added after the recode. No old code |
+| (new 0.3.0) | `networking_activity` | Added after the recode. No old code |
+| (new 0.3.0) | `queue_position` | Added after the recode. No old code |
 <!-- END:xwalk-nodes -->
 
 ## Arrows
@@ -107,6 +111,17 @@ Old compound arrows were split into one edge per pair. Where an old code appears
 | D8 | F38 | `unmeasured_traits` → `interview_completed` | neither |
 | D9 | F39 | `non_qualification_cues` → `judged_fit` | neither |
 | D10 | F40 | `help_used` → `scheduling_response` | neither |
+| (new 0.3.0) | F41 | `evidence_created` → `prior_relevant_experience` | both |
+| (new 0.3.0) | F42 | `evidence_created` → `skills_held` | both |
+| (new 0.3.0) | F43 | `prior_relevant_experience` → `evidence_presentation` | both |
+| (new 0.3.0) | F44 | `help_used` → `evidence_presentation` | both |
+| (new 0.3.0) | F45 | `evidence_presentation` → `evidence_noticed` | A |
+| (new 0.3.0) | F46 | `read_by_person` → `evidence_noticed` | A |
+| (new 0.3.0) | F47 | `evidence_noticed` → `judged_fit` | A |
+| (new 0.3.0) | F48 | `networking_activity` → `referral_or_contact` | both |
+| (new 0.3.0) | F49 | `application_timing` → `queue_position` | both |
+| (new 0.3.0) | F50 | `screening_process` → `queue_position` | both |
+| (new 0.3.0) | F51 | `queue_position` → `read_by_person` | B |
 <!-- END:xwalk-edges -->
 
 ## Old codes with no edge
@@ -126,4 +141,6 @@ Nodes and edges added after version 0.2.0 have no old code. They are listed here
 
 | Version | Added | Note |
 |---|---|---|
-| (none yet) | | |
+| 0.3.0 | Nodes `evidence_created`, `evidence_presentation`, `networking_activity`, `queue_position` | No old code and no counterpart on `main` |
+| 0.3.0 | Node `evidence_noticed` brought into Model A | Name and meaning from `main` (F01, F02) |
+| 0.3.0 | Edges F41 to F51 | All `hypothetical`. F45 (`evidence_presentation` → `evidence_noticed`) is the general form of `main`'s F01 (`evidence_line_placement` → `evidence_noticed`). F47 (`evidence_noticed` → `judged_fit`) and F13 (`judged_fit` → `invite`) together cover `main`'s F02 (`evidence_noticed` → `invite`) in two steps. Neither pair is merged |

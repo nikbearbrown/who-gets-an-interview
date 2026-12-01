@@ -39,3 +39,14 @@ F37	unmeasured_traits	help_used	unknown	not observable	random assignment removes
 F38	unmeasured_traits	interview_completed	unknown	not observable; also reaches every applicant-changeable signal	same as F37	neither	D8
 F39	non_qualification_cues	judged_fit	unknown	cannot be established by interviews; never treated as a lever	outside this study's methods; recorded so the model does not pretend the pathway is absent	neither	D9
 F40	help_used	scheduling_response	unknown	depends on what the help contains	field records separating invitations from completed interviews	neither	D10
+F41	evidence_created	prior_relevant_experience	hypothetical	over a cycle or more, not within one application	student-level arm with support for evidence creation, measured over two cycles	both	(new 0.3.0)
+F42	evidence_created	skills_held	hypothetical	over a cycle or more, not within one application	same as F41	both	(new 0.3.0)
+F43	prior_relevant_experience	evidence_presentation	hypothetical	evidence must exist before it can be presented	nested design: whether presentation matters more where real evidence exists	both	(new 0.3.0)
+F44	help_used	evidence_presentation	hypothetical	the first treatment of the application-level layer; the participant signs off that every line is true	tool log; comparison of the attached document with the frozen versions	both	(new 0.3.0)
+F45	evidence_presentation	evidence_noticed	hypothetical	Model A: applications that are read. Model B: no such arrow. Main's F01 is the placement-specific form	application-level coin flip; vignette	A	(new 0.3.0)
+F46	read_by_person	evidence_noticed	hypothetical	an application must be read for evidence to be noticed	process description	A	(new 0.3.0)
+F47	evidence_noticed	judged_fit	hypothetical	Model A only. Main's F02 draws evidence_noticed to invite directly	same as F45	A	(new 0.3.0)
+F48	networking_activity	referral_or_contact	hypothetical	networking may or may not produce a referral	student-level arm with support for structured networking; referral flag on invitations	both	(new 0.3.0)
+F49	application_timing	queue_position	hypothetical	all applications	time from posting opening to submission	both	(new 0.3.0)
+F50	screening_process	queue_position	hypothetical	review mode decides what a position means: as applications arrive, in batches, or after a deadline	interview reading-mode questions; timestamps where stored	both	(new 0.3.0)
+F51	queue_position	read_by_person	hypothetical	Model B: where review is as applications arrive and reading stops when slots fill. The detailed route for F25	queue-condition vignette for stated behavior; share submitted after selections were made (descriptive only)	B	(new 0.3.0)

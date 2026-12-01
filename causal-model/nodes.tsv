@@ -27,4 +27,8 @@ help_used	intervention	pill	Use of help	The student uses the help	U
 unmeasured_traits	unobserved	none	Unmeasured applicant traits	For example persistence; not observed and not drawn	L
 non_qualification_cues	unobserved	none	Cues unrelated to qualifications	Anything a reviewer may react to that is not a qualification; not drawn; never a lever	(in D9)
 evidence_line_placement	main_example	none	Evidence line placement	Node used only in main's fictional example edges F01	(main)
-evidence_noticed	main_example	none	Evidence noticed	Node used only in main's fictional example edges F01 and F02	(main)
+evidence_noticed	intermediate	pill	Evidence noticed	The reviewer notices the evidence while reading (node name from main)	(main)
+evidence_created	applicant_changeable	round	Evidence creation	Making new evidence of ability: portfolio work, a hackathon project. Slow: takes weeks and may reach employers only in the next cycle	(new 0.3.0)
+evidence_presentation	applicant_changeable	round	Evidence presentation	Whether and how genuine evidence appears in one application. Differs from tailoring, which is wording matched to a posting	(new 0.3.0)
+networking_activity	applicant_changeable	round	Networking	Conversations the applicant chooses and conducts that may lead to a referral or direct contact	(new 0.3.0)
+queue_position	intermediate	pill	Queue position	Time of arrival relative to when and how the employer reviews	(new 0.3.0)
