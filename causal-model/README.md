@@ -27,6 +27,19 @@ Three deliverables:
 | [evidence-register.csv](evidence-register.csv) | Evidence rows. In v0.1.0, twelve rows, all fictional |
 | [validation-plan.md](validation-plan.md) | What each kind of evidence can and cannot carry |
 
+## How this folder relates to the rest of the repository
+
+This draft was written before the repository's initial structure existed, so it is kept in one folder and changes no other file. It belongs to Paper 2. If the study leads adopt any of it, the natural homes are:
+
+| File here | Overlaps with on `main` | Suggested home |
+|---|---|---|
+| `interviewer-guide.md`, `expert-review-protocol.md` | [instruments/hiring-expert-guide.md](../instruments/hiring-expert-guide.md), which is shorter and adds two probes this draft lacks: "necessary, enough by itself, or only with another condition" and "could this detail be a proxy for something else" | `instruments/` |
+| `evidence-coding-template.*` | none | `instruments/` |
+| `causal-diagrams.md`, `evidence-register.*` | [examples/fictional-edge-register.tsv](../examples/fictional-edge-register.tsv), which uses different edge codes and a finer notion of what a reviewer notices | `methods/` and `examples/` |
+| `validation-plan.md` | [methods/paper-2-living-models.md](../methods/paper-2-living-models.md) | `methods/` |
+
+Node and arrow codes here (S, H, E, K, A, B, D) do not match the edge codes on `main` (F01 and so on). They would need one shared scheme before merging.
+
 ## The two models in one paragraph
 
 **Model A, "the reader decides":** every eligible application is read, and a truthful rewrite that matches the posting can change the reviewer's judgment. **Model B, "the queue decides":** many eligible applications are never read; what matters is reaching a reader before the interview slots are gone, and among those read, held credentials decide. They share most arrows and differ on two: whether tailoring changes judgment, and whether timing decides who is read.
