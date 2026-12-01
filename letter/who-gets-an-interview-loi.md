@@ -6,6 +6,8 @@ linestretch: 1
 colorlinks: true
 ---
 
+![Northeastern University College of Engineering](northeastern-coe-letterhead.png)
+
 # Who Gets an Interview? AI and Access to the First Rung of Work
 
 **Letter of Inquiry | Margaret Olivia Sage Grants | Societal Impacts of Artificial Intelligence**\
