@@ -1,0 +1,7 @@
+.env*
+/private/
+/restricted/
+/data/raw/
+/data/participants/
+/transcripts/
+.DS_Store

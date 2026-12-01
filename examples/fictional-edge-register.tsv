@@ -1,0 +1,4 @@
+edge_id	from	to	status	conditions	test
+F01	evidence_line_placement	evidence_noticed	fictional_hypothesis	same facts and role	randomized placement vignette
+F02	evidence_noticed	invite	fictional_hypothesis	minimums already met	requires separate identification
+F03	prior_relevant_experience	invite	fictional_rival_path	credentials and content held fixed in vignette	not estimated by vignette
