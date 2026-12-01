@@ -5,10 +5,11 @@ Two companion research papers about access to early-career work and what applica
 | Paper | Question | Evidence |
 | --- | --- | --- |
 | **1. Who Gets an Interview? Mapping the First Rung** | Where do applicants advance or stall, and how does that vary with role, employer, requirements, application channel and access to coaching? | Observed outcomes with explicit denominators, plus separately identified job-posting and occupational context. |
-| **2. What Would Help Someone Get an Interview?** | What mechanisms do screening experts see, and which actionable changes survive a test? | Structured expert elicitation, competing causal models, controlled screening vignettes and a proposed equal-time field comparison of skill-building and targeting versus broader search and application support. |
+| **2. What Would Help Someone Get an Interview?** | What mechanisms do screening experts see, and which actionable changes survive a test? | Structured expert elicitation, competing causal models, controlled screening vignettes and a proposed equal-time field comparison of 3-3-2 time allocation versus application-focused planning. |
 
 - [Paper 1: workforce research and visualization plan](methods/paper-1-workforce-analysis.md)
 - [Paper 2: Living Models study design](methods/paper-2-living-models.md)
+- [3-3-2 candidate-led interventions](methods/3-3-2-interventions.md)
 - [Draft expert interview guide](instruments/hiring-expert-guide.md)
 - [Data inventory, acquisition plan and release rules](data/README.md)
 - [Fictional edge register](examples/fictional-edge-register.tsv)
