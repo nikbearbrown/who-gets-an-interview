@@ -1,0 +1,129 @@
+# Who Gets an Interview? — machine-readable evidence register (arrows + nodes)
+# This file is the single source for the diagrams in methods/paper-2-causal-models.md and the
+# arrow tables in methods/paper-2-evidence-register.md
+# (render from repo root with: python3 methods/tools/render_paper2_models.py).
+#
+# RULES (also stated in methods/paper-2-study-design-index.md):
+# - No effect sizes, probabilities, weights, thresholds or screening rules.
+#   An arrow says only "a change here can change that"; it carries a STATUS, never a number.
+# - Evidence is either PUBLIC literature (existence/direction only, never its magnitudes)
+#   or FICTIONAL illustration (ids start with EV-F / F-EXP / FICT-). No real interviews yet.
+# - IRB approval is PENDING. Nothing here comes from real people, records or partners.
+
+register_version: "0.1"
+register_date: "2026-12-01"
+status_vocabulary:
+  design: "True by construction of the study (randomised offer)."
+  supported-by-interview: "At least one coded incident from an expert interview, confirmed at member check, supports the arrow. v0.1: only FICTIONAL mock incidents exist, so every such status is marked (FICTIONAL)."
+  supported-by-public-literature: "A cited public study shows the arrow exists in some setting (direction only). Transport to co-op hiring is NOT established."
+  disputed: "Incidents, experts, or expert vs literature disagree. Both sides are kept, with who disputed it."
+  unknown: "Proposed by the design team; no evidence either way yet."
+
+categories:
+  signal: "Applicant-changeable signal (the student can change it during the 8-week window)"
+  credential: "Held credential or characteristic (already on record; not changeable in 8 weeks; never a target for 'fixing')"
+  constraint: "Employer-controlled constraint (decided by the employer or its systems)"
+  process: "Process, timing or latent state (neither party fully controls it; often unobserved)"
+  offer: "Study arm: the randomised offer and its uptake"
+  outcome: "Outcome (invited and completed are separate nodes)"
+
+nodes:
+  T:        {cat: offer,      label: "Offered structured AI-assisted job-search help (randomised)"}
+  U:        {cat: offer,      label: "Uptake: student actually uses the help"}
+  S_TAIL:   {cat: signal,     label: "Posting-specific tailoring of résumé / cover note"}
+  S_EVID:   {cat: signal,     label: "Concrete project evidence shown"}
+  S_TARG:   {cat: signal,     label: "Which postings the student targets"}
+  S_VOL:    {cat: signal,     label: "Number of applications submitted"}
+  S_TIME:   {cat: signal,     label: "How soon after posting the student applies"}
+  S_FOLLOW: {cat: signal,     label: "Follow-up via recruiter or co-op coordinator"}
+  S_SCHED:  {cat: signal,     label: "Speed / flexibility answering an invitation"}
+  C_PROG:   {cat: credential, label: "Program, major, year, credential type"}
+  C_EXP:    {cat: credential, label: "Work / co-op history already on record"}
+  C_AUTH:   {cat: credential, label: "Work-authorisation status"}
+  C_PERC:   {cat: credential, label: "Traits a screener infers from name or record"}
+  E_ATS:    {cat: constraint, label: "Applicant-tracking knock-out filters"}
+  E_SPON:   {cat: constraint, label: "Sponsorship / authorisation policy"}
+  E_REQ:    {cat: constraint, label: "Requisition open and funded"}
+  E_CAL:    {cat: constraint, label: "When the employer reviews (hiring calendar)"}
+  E_LOAD:   {cat: constraint, label: "Applications per posting vs screener time"}
+  E_PIPE:   {cat: constraint, label: "Preferred pipelines: referrals, existing co-op ties"}
+  E_INTV:   {cat: constraint, label: "Interviewer / scheduling capacity"}
+  P_PASS:   {cat: process,    label: "Passes automated screen"}
+  P_REV:    {cat: process,    label: "Reviewed by a human (LATENT)"}
+  P_FIT:    {cat: process,    label: "Fit as perceived by screener (LATENT)"}
+  P_COMP:   {cat: process,    label: "Competing invitation or offer accepted"}
+  O_INV:    {cat: outcome,    label: "INVITED to ≥1 interview (8 wks)"}
+  O_CMP:    {cat: outcome,    label: "COMPLETED ≥1 interview (8 wks)"}
+
+# Arrow ids: A## belong to Model A (signal & fit), B## to Model B (constraint & pipeline).
+# 'disputed_by' names only FICTIONAL experts or public sources.
+arrows:
+  # ---------------- Model A: signal & fit ----------------
+  - {id: A01, model: A, from: T, to: U, status: design, evidence: [], note: "Offer is randomised; uptake is chosen by the student."}
+  - {id: A02, model: A, from: U, to: S_TAIL, status: unknown, evidence: [], note: "Central Model-A mechanism: help improves tailoring."}
+  - {id: A03, model: A, from: U, to: S_EVID, status: unknown, evidence: []}
+  - {id: A04, model: A, from: U, to: S_TARG, status: supported-by-public-literature, evidence: [EV-L05], note: "An online advice tool changed which occupations job seekers targeted (different population: UK job seekers, not co-op students)."}
+  - {id: A05, model: A, from: S_TAIL, to: P_PASS, status: disputed, evidence: [EV-F02, EV-F04], disputed_by: "F-EXP-02 (FICTIONAL): 'our filters only check authorisation and graduation date'", note: "Keyword matching may or may not matter at the knock-out stage."}
+  - {id: A06, model: A, from: E_ATS, to: P_PASS, status: supported-by-interview, fictional: true, evidence: [EV-F02]}
+  - {id: A07, model: A, from: C_AUTH, to: P_PASS, status: supported-by-interview, fictional: true, evidence: [EV-F02]}
+  - {id: A08, model: A, from: S_TAIL, to: P_FIT, status: supported-by-interview, fictional: true, evidence: [EV-F01]}
+  - {id: A09, model: A, from: S_EVID, to: P_FIT, status: supported-by-interview, fictional: true, evidence: [EV-F01]}
+  - {id: A10, model: A, from: C_PROG, to: P_FIT, status: supported-by-public-literature, evidence: [EV-L04], note: "Credential type changed callbacks in an audit study (different population)."}
+  - {id: A11, model: A, from: C_EXP, to: P_FIT, status: supported-by-public-literature, evidence: [EV-L03, EV-F01], note: "Work history on the résumé changed callbacks in an audit study (unemployment spells; different population)."}
+  - {id: A12, model: A, from: C_PERC, to: P_FIT, status: disputed, evidence: [EV-L01, EV-L02, EV-L09], disputed_by: "F-EXP-01 (FICTIONAL): 'names play no part here'. Public audit studies show callback gaps by name in other settings; introspective denial is not evidence of absence (EV-L09).", note: "Kept in the model; NOT a factor applicants should be asked to change."}
+  - {id: A13, model: A, from: S_TARG, to: P_FIT, status: unknown, evidence: []}
+  - {id: A14, model: A, from: S_FOLLOW, to: P_FIT, status: unknown, evidence: []}
+  - {id: A15, model: A, from: P_PASS, to: O_INV, status: supported-by-interview, fictional: true, evidence: [EV-F02], note: "Necessary gate in this model."}
+  - {id: A16, model: A, from: P_FIT, to: O_INV, status: supported-by-interview, fictional: true, evidence: [EV-F01]}
+  - {id: A17, model: A, from: O_INV, to: O_CMP, status: design, evidence: [], note: "Completion requires an invitation."}
+  - {id: A18, model: A, from: S_SCHED, to: O_CMP, status: supported-by-interview, fictional: true, evidence: [EV-F03]}
+  - {id: A19, model: A, from: E_INTV, to: O_CMP, status: unknown, evidence: []}
+  # ---------------- Model B: constraint & pipeline ----------------
+  - {id: B01, model: B, from: T, to: U, status: design, evidence: []}
+  - {id: B02, model: B, from: U, to: S_VOL, status: unknown, evidence: [], note: "Central Model-B mechanism: help raises volume."}
+  - {id: B03, model: B, from: U, to: S_TIME, status: unknown, evidence: [], note: "Central Model-B mechanism: help speeds applications."}
+  - {id: B04, model: B, from: E_ATS, to: P_PASS, status: supported-by-interview, fictional: true, evidence: [EV-F02]}
+  - {id: B05, model: B, from: C_AUTH, to: P_PASS, status: supported-by-interview, fictional: true, evidence: [EV-F02]}
+  - {id: B06, model: B, from: E_SPON, to: P_PASS, status: supported-by-interview, fictional: true, evidence: [EV-F02], note: "Interacts with C_AUTH; neither is changeable by the student."}
+  - {id: B07, model: B, from: C_PROG, to: P_PASS, status: unknown, evidence: [], note: "e.g. a required major field."}
+  - {id: B08, model: B, from: P_PASS, to: P_REV, status: supported-by-interview, fictional: true, evidence: [EV-F04]}
+  - {id: B09, model: B, from: E_REQ, to: P_REV, status: unknown, evidence: []}
+  - {id: B10, model: B, from: E_CAL, to: P_REV, status: supported-by-interview, fictional: true, evidence: [EV-F04]}
+  - {id: B11, model: B, from: E_LOAD, to: P_REV, status: supported-by-interview, fictional: true, evidence: [EV-F04]}
+  - {id: B12, model: B, from: S_TIME, to: P_REV, status: supported-by-interview, fictional: true, evidence: [EV-F04], note: "'We stopped reading once the slate was full' (FICTIONAL). Boundary: fails for low-volume postings."}
+  - {id: B13, model: B, from: E_PIPE, to: P_REV, status: unknown, evidence: []}
+  - {id: B14, model: B, from: S_FOLLOW, to: P_REV, status: disputed, evidence: [EV-F05], disputed_by: "F-EXP-03 (FICTIONAL) at member check: 'follow-ups go to a shared inbox nobody reads'", note: "Illustrates an expert correction; see causal-models.md §6."}
+  - {id: B15, model: B, from: S_VOL, to: O_INV, status: unknown, evidence: [], note: "More applications = more chances of being reviewed somewhere. Says nothing about any one application."}
+  - {id: B16, model: B, from: S_VOL, to: E_LOAD, status: supported-by-public-literature, evidence: [EV-L06], note: "Interference: treated students' extra applications add to the queue other applicants face (displacement shown for job-search assistance in another setting)."}
+  - {id: B17, model: B, from: P_REV, to: O_INV, status: supported-by-interview, fictional: true, evidence: [EV-F04], note: "Necessary gate in this model."}
+  - {id: B18, model: B, from: C_EXP, to: O_INV, status: supported-by-public-literature, evidence: [EV-L03]}
+  - {id: B19, model: B, from: C_PERC, to: O_INV, status: supported-by-public-literature, evidence: [EV-L01, EV-L02], note: "Same contested arrow as A12; Model B places it at the invite decision."}
+  - {id: B20, model: B, from: S_TAIL, to: O_INV, status: disputed, evidence: [EV-F01, EV-F04], disputed_by: "F-EXP-01 vs F-EXP-02 (both FICTIONAL) disagree on whether content matters once reviewed"}
+  - {id: B21, model: B, from: O_INV, to: O_CMP, status: design, evidence: []}
+  - {id: B22, model: B, from: E_REQ, to: O_CMP, status: supported-by-interview, fictional: true, evidence: [EV-F03], note: "Requisition frozen after invitation."}
+  - {id: B23, model: B, from: E_INTV, to: O_CMP, status: unknown, evidence: []}
+  - {id: B24, model: B, from: S_SCHED, to: O_CMP, status: supported-by-interview, fictional: true, evidence: [EV-F03]}
+  - {id: B25, model: B, from: O_INV, to: P_COMP, status: unknown, evidence: [], note: "More invitations elsewhere -> more chance of a competing offer."}
+  - {id: B26, model: B, from: P_COMP, to: O_CMP, status: unknown, evidence: [], note: "Student withdraws before the interview happens."}
+
+# Feedback loop (Living Models Ch 15 'feedback-loop probe'): kept out of the acyclic
+# diagrams and recorded here as time-indexed, per Ch 16 Phase Two.
+feedback:
+  - {id: FB1, models: [A, B], path: "silence or rejection in weeks 1–4 -> fewer / later applications in weeks 5–8 (S_VOL, S_TIME)", status: unknown, note: "Discouragement loop; closes inside the 8-week window, so it matters for the field test."}
+  - {id: FB2, models: [B], path: "many AI-assisted applications across the market -> employers tighten ATS filters or lean on referrals (E_ATS, E_PIPE)", status: unknown, note: "Structural-drift risk in the sense of Living Models Ch 20; would change the model, not just its strengths."}
+
+evidence_items:
+  # Public literature: cited for existence/direction only. Magnitudes are deliberately not transcribed.
+  EV-L01: {type: public, ref: "Bertrand & Mullainathan (2004), AER 94(4):991–1013, doi:10.1257/0002828042002561", claim: "Matched fictitious résumés with different name-implied race received different callback rates (Boston and Chicago ads)."}
+  EV-L02: {type: public, ref: "Quillian, Pager, Hexel & Midtbøen (2017), PNAS 114(41):10870–10875, doi:10.1073/pnas.1706255114", claim: "Meta-analysis of US field experiments: callback gaps by race persisted over time."}
+  EV-L03: {type: public, ref: "Kroft, Lange & Notowidigdo (2013), QJE 128(3):1123–1167, doi:10.1093/qje/qjt015", claim: "Callbacks varied with the unemployment spell shown on fictitious résumés."}
+  EV-L04: {type: public, ref: "Deming, Yuchtman, Abulafi, Goldin & Katz (2016), AER 106(3):778–806, doi:10.1257/aer.20141757", claim: "Callbacks varied with the type of institution on the credential."}
+  EV-L05: {type: public, ref: "Belot, Kircher & Muller (2019), REStud 86(4):1411–1447, doi:10.1093/restud/rdy059", claim: "An online advice tool suggesting broader occupations changed job seekers' search breadth; the paper reports effects on job interviews."}
+  EV-L06: {type: public, ref: "Crépon, Duflo, Gurgand, Rathelot & Zamora (2013), QJE 128(2):531–580, doi:10.1093/qje/qjt001", claim: "Job-search assistance had displacement effects on untreated job seekers in the same labour markets."}
+  EV-L09: {type: public, ref: "Nisbett & Wilson (1977), Psychological Review 84(3):231–259, doi:10.1037/0033-295X.84.3.231", claim: "People's verbal reports about what influenced their judgments can be inaccurate."}
+  # FICTIONAL illustration items (mock incidents written by the design team; no real person or employer)
+  EV-F01: {type: FICTIONAL, ref: "FICT-INC-001 / F-EXP-01", claim: "Invited applicant: screener cites a described class project matching the posting."}
+  EV-F02: {type: FICTIONAL, ref: "FICT-INC-002 / F-EXP-02", claim: "Not invited: auto-rejected on an authorisation question before any human saw it."}
+  EV-F03: {type: FICTIONAL, ref: "FICT-INC-003 and FICT-INC-004 / F-EXP-02", claim: "Invited but not completed: (003) requisition frozen before the interview; (004) applicant answered the scheduling email after slots were filled."}
+  EV-F04: {type: FICTIONAL, ref: "Worked example, Acme Widgets Lab (FICTIONAL) / F-EXP-02", claim: "Screener reviewed in arrival order and stopped once the slate was full."}
+  EV-F05: {type: FICTIONAL, ref: "Member-check note MC-F-01 / F-EXP-03", claim: "Expert rejects the follow-up arrow for her organisation."}
